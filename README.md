@@ -12,7 +12,7 @@
 
 ---
 
-## Description
+## 📝 **Description**
 
 **Watch the night sky for Santa's sleigh!**
 
@@ -22,7 +22,7 @@ Find reindeer in cold biomes, gather a team of nine to fly a sleigh of your own,
 
 Art by **Gaiezza**.
 
-## License
+## 📜 **License and right of use**
 
 Christmas Tales is published under the [Crystal Nest Community License v1](https://github.com/Crystal-Nest/christmas-tales/blob/26.4/LICENSE). It uses the [Cobweb Mod Template](https://github.com/Crystal-Nest/cobweb-mod-template).
 
