@@ -20,11 +20,27 @@ Christmas Tales brings Christmas folklore to Minecraft. A rare nighttime encount
 
 Find reindeer in cold biomes, gather a team of nine to fly a sleigh of your own, and see what Santa leaves for you. Your actions determine what's in his presents, from valuables to a lump of coal.
 
-Art by **Gaiezza**.
+Art by **Gaiezza**. Built with the [Cobweb Mod Template](https://github.com/Crystal-Nest/cobweb-mod-template).
+
+## ✨ **Features**
+
+- 🎅 **Santa's nighttime visit.** On rare nights, Santa crosses the sky with eight reindeer and Rudolph leading the team with his glowing red nose. Nearby players hear Christmas music as the sleigh passes.
+- 🦌 **Wild reindeer.** Find reindeer roaming cold biomes.
+- 🛷 **Ride your own flying sleigh.** Assemble a team of nine reindeer and take to the sky.
+- 🎁 **Presents from Santa.** Your actions determine whether Santa leaves you valuables or coal.
+
+## 🔗 **Dependencies**
+
+| Mod | Loader | Requirement |
+| :--- | :---: | :---: |
+| [Cobweb](https://modrinth.com/mod/cobweb) | All | Required |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | Fabric | Required |
 
 ## 📜 **License and right of use**
 
-Christmas Tales is published under the [Crystal Nest Community License v1](https://github.com/Crystal-Nest/christmas-tales/blob/26.4/LICENSE). It uses the [Cobweb Mod Template](https://github.com/Crystal-Nest/cobweb-mod-template).
+Feel free to use this mod for any modpack or video, just be sure to give credit and possibly link [here](https://github.com/Crystal-Nest/christmas-tales#readme).
+
+This project is published under the [Crystal Nest Community License v1](https://github.com/Crystal-Nest/christmas-tales/blob/26.4/LICENSE).
 
 ## ❤️ **Support the Nest**
 
