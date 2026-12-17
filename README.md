@@ -34,12 +34,10 @@ Art by **Gaiezza**. Built with the [Cobweb Mod Template](https://github.com/Crys
 | Mod | Loader | Requirement |
 | :--- | :---: | :---: |
 | [Cobweb](https://modrinth.com/mod/cobweb) | All | Required |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | Fabric | Required |
 
 ## 📜 **License and right of use**
 
-Feel free to use this mod for any modpack or video, just be sure to give credit and possibly link [here](https://github.com/Crystal-Nest/christmas-tales#readme).
-
+Feel free to use this mod for any modpack or video, just be sure to give credit and possibly link [here](https://github.com/Crystal-Nest/christmas-tales#readme).  
 This project is published under the [Crystal Nest Community License v1](https://github.com/Crystal-Nest/christmas-tales/blob/26.4/LICENSE).
 
 ## ❤️ **Support the Nest**
