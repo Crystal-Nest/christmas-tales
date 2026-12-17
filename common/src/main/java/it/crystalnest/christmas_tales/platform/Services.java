@@ -1,7 +1,7 @@
-package it.crystalnest.cobweb_mod_template.platform;
+package it.crystalnest.christmas_tales.platform;
 
-import it.crystalnest.cobweb_mod_template.Constants;
-import it.crystalnest.cobweb_mod_template.platform.services.PlatformHelper;
+import it.crystalnest.christmas_tales.Constants;
+import it.crystalnest.christmas_tales.platform.services.PlatformHelper;
 
 import java.util.ServiceLoader;
 

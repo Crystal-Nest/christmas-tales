@@ -1,4 +1,4 @@
 @ApiStatus.Internal
-package it.crystalnest.cobweb_mod_template.platform;
+package it.crystalnest.christmas_tales.platform;
 
 import org.jetbrains.annotations.ApiStatus;

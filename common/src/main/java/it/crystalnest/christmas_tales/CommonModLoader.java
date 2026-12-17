@@ -1,7 +1,7 @@
-package it.crystalnest.cobweb_mod_template;
+package it.crystalnest.christmas_tales;
 
 import it.crystalnest.cobweb.api.platform.PlatformQueries;
-import it.crystalnest.cobweb_mod_template.platform.Services;
+import it.crystalnest.christmas_tales.platform.Services;
 import org.jetbrains.annotations.ApiStatus;
 
 /**

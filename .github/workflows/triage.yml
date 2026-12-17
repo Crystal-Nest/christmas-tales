@@ -1,0 +1,12 @@
+name: Update issue triage
+
+on:
+  issues:
+    types: [closed, unlabeled]
+
+jobs:
+  triage:
+    if: github.event.action == 'closed' || github.event.label.name == 'waiting for author'
+    permissions:
+      issues: write
+    uses: Crystal-Nest/.github/.github/workflows/triage.yml@main

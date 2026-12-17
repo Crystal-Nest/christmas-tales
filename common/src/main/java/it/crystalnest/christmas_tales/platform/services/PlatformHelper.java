@@ -1,4 +1,4 @@
-package it.crystalnest.cobweb_mod_template.platform.services;
+package it.crystalnest.christmas_tales.platform.services;
 
 import it.crystalnest.cobweb.api.platform.PlatformQueries;
 

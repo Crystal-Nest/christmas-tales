@@ -1,6 +1,6 @@
-package it.crystalnest.cobweb_mod_template.platform;
+package it.crystalnest.christmas_tales.platform;
 
-import it.crystalnest.cobweb_mod_template.platform.services.PlatformHelper;
+import it.crystalnest.christmas_tales.platform.services.PlatformHelper;
 import net.fabricmc.loader.api.FabricLoader;
 
 import java.nio.file.Path;

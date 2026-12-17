@@ -1,62 +1,30 @@
-![Cobweb Mod Template banner](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/cobweb-mod-template/banner.png "Cobweb Mod Template banner")
+![Christmas Tales banner](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/christmas-tales/banner.png "Christmas Tales banner")
 
 ---
 
-![Minecraft](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/minecraft/minecraft.svg "Minecraft")[![26.4](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/minecraft/26-4.svg "26.4")](https://modrinth.com/mod/cobweb-mod-template/versions?g=26.4)![Separator](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/separator.svg)[![26.3](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/minecraft/26-3.svg "26.3")](https://modrinth.com/mod/cobweb-mod-template/versions?g=26.3)![Separator](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/separator.svg)[![26.2](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/minecraft/26-2.svg "26.2")](https://modrinth.com/mod/cobweb-mod-template/versions?g=26.2)![Separator](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/separator.svg)[![26.1.x](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/minecraft/26-1-x.svg "26.1.x")](https://modrinth.com/mod/cobweb-mod-template/versions?g=26.1)
+![Minecraft](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/minecraft/minecraft.svg "Minecraft")[![26.4](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/minecraft/26-4.svg "26.4")](https://modrinth.com/mod/christmas-tales/versions?g=26.4)![Separator](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/separator.svg)[![26.3](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/minecraft/26-3.svg "26.3")](https://modrinth.com/mod/christmas-tales/versions?g=26.3)![Separator](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/separator.svg)[![26.2](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/minecraft/26-2.svg "26.2")](https://modrinth.com/mod/christmas-tales/versions?g=26.2)![Separator](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/separator.svg)[![26.1.x](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/minecraft/26-1-x.svg "26.1.x")](https://modrinth.com/mod/christmas-tales/versions?g=26.1)
 
-![Loader](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/loader/loader.svg "Loader")[![NeoForge](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/loader/neoforge.svg "NeoForge")](https://modrinth.com/mod/cobweb-mod-template/versions?l=neoforge)![Separator](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/separator.svg)[![Fabric](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/loader/fabric.svg "Fabric")](https://modrinth.com/mod/cobweb-mod-template/versions?l=fabric)
+![Loader](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/loader/loader.svg "Loader")[![NeoForge](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/loader/neoforge.svg "NeoForge")](https://modrinth.com/mod/christmas-tales/versions?l=neoforge)![Separator](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/separator.svg)[![Fabric](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/loader/fabric.svg "Fabric")](https://modrinth.com/mod/christmas-tales/versions?l=fabric)
 
 ![Overlay](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/side/client-server.svg)
 
-![Issues](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/github/issues.svg "Issues")[![GitHub](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/github/github.svg "GitHub")](https://github.com/crystal-nest/cobweb-mod-template/issues)
+![Issues](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/github/issues.svg "Issues")[![GitHub](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/github/github.svg "GitHub")](https://github.com/crystal-nest/christmas-tales/issues)
 
 ---
 
-## 📝 **Description**
+## Description
 
-Multiloader skeleton for Minecraft mods!  
-Built on [Jared's MultiLoaderTemplate](https://github.com/jaredlll08/MultiLoader-Template), with the addition of:
+**Watch the night sky for Santa's sleigh!**
 
-- Tasks to publish on Maven, GitHub, Modrinth, and CurseForge.
-- [Cobweb](https://modrinth.com/mod/cobweb) API dependency.
-- An example loader-specific service with Fabric and NeoForge implementations.
-- A little bit more Javadoc.
-- Code style changes.
+Christmas Tales brings Christmas folklore to Minecraft. A rare nighttime encounter sends Santa across the sky in a flying sleigh pulled by nine reindeer, with Rudolph's glowing red nose out front and Christmas music announcing their arrival.
 
-***Note: the intended use of this template is to create a repository from it, and then update each branch with the content built by our [official generator](https://crystalnest.it/#/generator).***
+Find reindeer in cold biomes, gather a team of nine to fly a sleigh of your own, and see what Santa leaves for you. Your actions determine what's in his presents, from valuables to a lump of coal.
 
-## 🛠️ **Setup completion**
+Art by **Gaiezza**.
 
-To complete the setup:
+## License
 
-- Change the [Support us](#-support-the-nest) section and the banner link.
-- Add your project CurseForge ID in the `gradle.properties`.
-- Replace the template mod ID, package names, service descriptors, resource paths and project metadata with your own.
-- Update the changelog with proper release notes.
-
-## ⚙️ **Configuration**
-
-To add configuration to your mod, [Fzzy Config](https://github.com/fzzyhmstrs/fconfig) is suggested (but not mandatory).
-See the [Fzzy Config documentation](https://moddedmc.wiki/en/project/fzzy-config/latest/docs/config-design/New-Configs) for a quick setup.
-
-## 🔩 **Loader-specific services**
-
-Use Cobweb's `PlatformQueries` to query the active loader, physical side, launch environment, and loaded mods. The startup example logs the physical side. A singleplayer integrated server shares the `CLIENT` side. The example `PlatformHelper` returns the game directory through Fabric Loader or NeoForge's path registry.
-
-For another loader-specific operation, add a common service interface, provide an implementation in each loader module and declare it in that module's `META-INF/services` file. `Services` resolves the implementation from common code. Keep each descriptor's filename and implementation name aligned when renaming packages.
-
-## 🗑️ **Removing Platforms and Loaders**
-
-While this template includes support for Fabric and NeoForge, you can easily remove support for the ones you don't need.  
-This can be done by deleting the subproject folder and then removing it from the associated `include` in the `settings.gradle` file, along with deleting the related Gradle properties.
-
-The same thing applies for the different publishing platforms, Maven, GitHub, Modrinth, and CurseForge.  
-To remove support for the ones you don't need just remove the section and properties regarding them.
-
-## 📜 **License and right of use**
-
-Feel free to use this mod template for any mod, just be sure to give credit and possibly link [here](https://github.com/crystal-nest/cobweb-mod-template#readme).  
-This project is published under the [GNU General Public License v3.0](https://github.com/crystal-nest/cobweb-mod-template/blob/master/LICENSE).
+Christmas Tales is published under the [Crystal Nest Community License v1](https://github.com/Crystal-Nest/christmas-tales/blob/26.4/LICENSE). It uses the [Cobweb Mod Template](https://github.com/Crystal-Nest/cobweb-mod-template).
 
 ## ❤️ **Support the Nest**
 
