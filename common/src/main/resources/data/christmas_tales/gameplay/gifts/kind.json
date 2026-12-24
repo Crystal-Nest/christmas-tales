@@ -1,0 +1,353 @@
+{
+  "empty": {
+    "minimum": 36,
+    "weight": 14
+  },
+  "entries": [
+    {
+      "item": "minecraft:copper_ingot",
+      "weight": 45,
+      "min": 8,
+      "max": 20
+    },
+    {
+      "item": "minecraft:iron_ingot",
+      "weight": 45,
+      "min": 8,
+      "max": 20
+    },
+    {
+      "item": "minecraft:redstone",
+      "weight": 45,
+      "min": 8,
+      "max": 20
+    },
+    {
+      "item": "minecraft:lapis_lazuli",
+      "weight": 45,
+      "min": 8,
+      "max": 20
+    },
+    {
+      "item": "minecraft:gold_ingot",
+      "weight": 35,
+      "min": 2,
+      "max": 5
+    },
+    {
+      "item": "minecraft:amethyst_shard",
+      "weight": 35,
+      "min": 4,
+      "max": 10
+    },
+    {
+      "item": "minecraft:cookie",
+      "weight": 35,
+      "min": 3,
+      "max": 10
+    },
+    {
+      "item": "minecraft:carrot",
+      "weight": 35,
+      "min": 3,
+      "max": 10
+    },
+    {
+      "item": "minecraft:emerald",
+      "weight": 35,
+      "min": 1,
+      "max": 4
+    },
+    {
+      "item": "minecraft:ender_pearl",
+      "weight": 8,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "item": "minecraft:diamond",
+      "weight": 5,
+      "min": 1,
+      "max": 1
+    },
+    {
+      "item": "minecraft:golden_carrot",
+      "weight": 40,
+      "min": 1,
+      "max": 4
+    },
+    {
+      "item": "minecraft:iron_pickaxe",
+      "weight": 8,
+      "min": 1,
+      "max": 1,
+      "enchant": "tool"
+    },
+    {
+      "item": "minecraft:iron_axe",
+      "weight": 8,
+      "min": 1,
+      "max": 1,
+      "enchant": "tool"
+    },
+    {
+      "item": "minecraft:iron_shovel",
+      "weight": 8,
+      "min": 1,
+      "max": 1,
+      "enchant": "tool"
+    },
+    {
+      "item": "minecraft:iron_hoe",
+      "weight": 8,
+      "min": 1,
+      "max": 1,
+      "enchant": "tool"
+    },
+    {
+      "item": "minecraft:iron_sword",
+      "weight": 8,
+      "min": 1,
+      "max": 1,
+      "enchant": "weapon"
+    },
+    {
+      "item": "minecraft:chainmail_helmet",
+      "weight": 4,
+      "min": 1,
+      "max": 1,
+      "enchant": "armor"
+    },
+    {
+      "item": "minecraft:chainmail_chestplate",
+      "weight": 4,
+      "min": 1,
+      "max": 1,
+      "enchant": "armor"
+    },
+    {
+      "item": "minecraft:chainmail_leggings",
+      "weight": 4,
+      "min": 1,
+      "max": 1,
+      "enchant": "armor"
+    },
+    {
+      "item": "minecraft:chainmail_boots",
+      "weight": 4,
+      "min": 1,
+      "max": 1,
+      "enchant": "armor"
+    },
+    {
+      "item": "minecraft:iron_helmet",
+      "weight": 4,
+      "min": 1,
+      "max": 1,
+      "enchant": "armor"
+    },
+    {
+      "item": "minecraft:iron_chestplate",
+      "weight": 4,
+      "min": 1,
+      "max": 1,
+      "enchant": "armor"
+    },
+    {
+      "item": "minecraft:iron_leggings",
+      "weight": 4,
+      "min": 1,
+      "max": 1,
+      "enchant": "armor"
+    },
+    {
+      "item": "minecraft:iron_boots",
+      "weight": 4,
+      "min": 1,
+      "max": 1,
+      "enchant": "armor"
+    },
+    {
+      "item": "minecraft:shears",
+      "weight": 6,
+      "min": 1,
+      "max": 1,
+      "enchant": "tool"
+    },
+    {
+      "item": "minecraft:bow",
+      "weight": 7,
+      "min": 1,
+      "max": 1,
+      "enchant": "weapon"
+    },
+    {
+      "item": "minecraft:crossbow",
+      "weight": 7,
+      "min": 1,
+      "max": 1,
+      "enchant": "weapon"
+    },
+    {
+      "item": "minecraft:fishing_rod",
+      "weight": 6,
+      "min": 1,
+      "max": 1,
+      "enchant": "utility"
+    },
+    {
+      "item": "minecraft:spyglass",
+      "weight": 5,
+      "min": 1,
+      "max": 1
+    },
+    {
+      "item": "minecraft:shield",
+      "weight": 7,
+      "min": 1,
+      "max": 1,
+      "enchant": "utility"
+    },
+    {
+      "item": "minecraft:enchanted_book",
+      "weight": 25,
+      "min": 1,
+      "max": 1,
+      "enchant": "book"
+    }
+  ],
+  "enchantments": {
+    "tool": {
+      "rolls": 1,
+      "chance": 0.7,
+      "choices": [
+        {
+          "id": "minecraft:efficiency",
+          "min": 1,
+          "max": 2,
+          "weight": 1
+        },
+        {
+          "id": "minecraft:unbreaking",
+          "min": 1,
+          "max": 1,
+          "weight": 1
+        }
+      ]
+    },
+    "weapon": {
+      "rolls": 1,
+      "chance": 0.7,
+      "choices": [
+        {
+          "id": "minecraft:sharpness",
+          "min": 1,
+          "max": 2,
+          "weight": 1
+        },
+        {
+          "id": "minecraft:power",
+          "min": 1,
+          "max": 2,
+          "weight": 1
+        },
+        {
+          "id": "minecraft:unbreaking",
+          "min": 1,
+          "max": 1,
+          "weight": 1
+        },
+        {
+          "id": "minecraft:quick_charge",
+          "min": 1,
+          "max": 1,
+          "weight": 1
+        }
+      ]
+    },
+    "armor": {
+      "rolls": 1,
+      "chance": 0.7,
+      "choices": [
+        {
+          "id": "minecraft:protection",
+          "min": 1,
+          "max": 2,
+          "weight": 1
+        },
+        {
+          "id": "minecraft:unbreaking",
+          "min": 1,
+          "max": 1,
+          "weight": 1
+        },
+        {
+          "id": "minecraft:feather_falling",
+          "min": 1,
+          "max": 1,
+          "weight": 1
+        }
+      ]
+    },
+    "utility": {
+      "rolls": 1,
+      "chance": 0.7,
+      "choices": [
+        {
+          "id": "minecraft:unbreaking",
+          "min": 1,
+          "max": 1,
+          "weight": 1
+        },
+        {
+          "id": "minecraft:luck_of_the_sea",
+          "min": 1,
+          "max": 1,
+          "weight": 1
+        },
+        {
+          "id": "minecraft:lure",
+          "min": 1,
+          "max": 1,
+          "weight": 1
+        }
+      ]
+    },
+    "book": {
+      "rolls": 1,
+      "chance": 1.0,
+      "choices": [
+        {
+          "id": "minecraft:efficiency",
+          "min": 1,
+          "max": 2,
+          "weight": 1
+        },
+        {
+          "id": "minecraft:protection",
+          "min": 1,
+          "max": 2,
+          "weight": 1
+        },
+        {
+          "id": "minecraft:power",
+          "min": 1,
+          "max": 2,
+          "weight": 1
+        },
+        {
+          "id": "minecraft:unbreaking",
+          "min": 1,
+          "max": 1,
+          "weight": 1
+        },
+        {
+          "id": "minecraft:sharpness",
+          "min": 1,
+          "max": 2,
+          "weight": 1
+        }
+      ]
+    }
+  }
+}

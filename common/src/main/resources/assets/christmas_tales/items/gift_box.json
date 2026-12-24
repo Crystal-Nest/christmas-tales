@@ -1,0 +1,55 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:display_context",
+    "cases": [
+      {
+        "when": "gui",
+        "model": {
+          "type": "minecraft:condition",
+          "property": "minecraft:bundle/has_selected_item",
+          "on_false": {
+            "type": "minecraft:model",
+            "model": "christmas_tales:block/gift_box"
+          },
+          "on_true": {
+            "type": "minecraft:composite",
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "christmas_tales:block/box_open_back",
+                "tints": [
+                  {
+                    "type": "minecraft:constant",
+                    "value": -9934744
+                  }
+                ]
+              },
+              {
+                "type": "christmas_tales:gift_box_selected_item"
+              },
+              {
+                "type": "minecraft:model",
+                "model": "christmas_tales:block/box_open_front",
+                "tints": [
+                  {
+                    "type": "minecraft:constant",
+                    "value": -4737097
+                  },
+                  {
+                    "type": "minecraft:constant",
+                    "value": -8158333
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "christmas_tales:block/gift_box"
+    }
+  }
+}

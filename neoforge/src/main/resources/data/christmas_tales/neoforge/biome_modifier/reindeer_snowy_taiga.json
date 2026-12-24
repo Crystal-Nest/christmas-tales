@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "minecraft:snowy_taiga",
+  "spawners": {
+    "type": "christmas_tales:reindeer",
+    "weight": 8,
+    "minCount": 2,
+    "maxCount": 4
+  }
+}

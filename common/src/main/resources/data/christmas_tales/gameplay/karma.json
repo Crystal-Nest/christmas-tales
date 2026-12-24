@@ -1,0 +1,147 @@
+{
+  "daily_gain": 12.5,
+  "cycle_gain": 100,
+  "daily_events": 3,
+  "cycle_events": 10,
+  "positive_decay": 1.5625,
+  "negative_decay": 0.78125,
+  "hit_cooldown": 600,
+  "defence_window": 600,
+  "repeat_window": 24000,
+  "raid_radius": 96,
+  "rescue_radius": 4,
+  "actions": {
+    "cure_zombie_villager": {
+      "points": 4
+    },
+    "hero_of_the_village": {
+      "points": 5
+    },
+    "promote_villager": {
+      "points": 2
+    },
+    "repair_golem": {
+      "points": 1
+    },
+    "heal_villager": {
+      "points": 1
+    },
+    "free_allay": {
+      "points": 3
+    },
+    "tame": {
+      "points": 0.125
+    },
+    "breed": {
+      "points": 0.125
+    },
+    "heal_pet": {
+      "points": 0.5
+    },
+    "raise_baby": {
+      "points": 0.5
+    },
+    "heal_player": {
+      "points": 1
+    },
+    "give_gift": {
+      "points": 1
+    },
+    "kill_pillager": {
+      "points": 1
+    },
+    "kill_evoker": {
+      "points": 2
+    },
+    "kill_ravager": {
+      "points": 3
+    },
+    "kill_wither": {
+      "points": 5
+    },
+    "kill_dragon": {
+      "points": 5
+    },
+    "heal_elf": {
+      "points": 1.5
+    },
+    "heal_reindeer": {
+      "points": 0.5
+    },
+    "heal_rudolph": {
+      "points": 1
+    },
+    "heal_santa": {
+      "points": 1
+    },
+    "kill_krampus": {
+      "points": 5
+    },
+    "hit_villager": {
+      "points": -1
+    },
+    "kill_villager": {
+      "points": -5
+    },
+    "kill_villager_child": {
+      "points": -7.5
+    },
+    "kill_wandering_trader": {
+      "points": -3
+    },
+    "kill_village_golem": {
+      "points": -5
+    },
+    "kill_allay": {
+      "points": -5
+    },
+    "abandon_raid": {
+      "points": -5
+    },
+    "village_fire": {
+      "points": -1
+    },
+    "kill_animal": {
+      "points": -1
+    },
+    "kill_baby": {
+      "points": -1.5
+    },
+    "kill_own_pet": {
+      "points": -5
+    },
+    "kill_other_pet": {
+      "points": -7.5
+    },
+    "animal_fire": {
+      "points": -1
+    },
+    "unprovoked_kill": {
+      "points": -10
+    },
+    "repeat_kill": {
+      "points": -5
+    },
+    "hit_elf": {
+      "points": -1.5
+    },
+    "kill_elf": {
+      "points": -5
+    },
+    "kill_reindeer": {
+      "points": -1
+    },
+    "kill_rudolph": {
+      "points": -2
+    },
+    "hit_santa": {
+      "points": -3
+    },
+    "kill_santa": {
+      "points": -50
+    },
+    "open_others_gift": {
+      "points": -3
+    }
+  }
+}
