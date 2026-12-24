@@ -11,6 +11,7 @@ import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntitySpawnReason;
 import net.minecraft.world.level.block.BedBlock;
 import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.HorizontalDirectionalBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BedPart;
 import net.minecraft.world.level.pathfinder.Path;
@@ -39,19 +40,8 @@ public final class KrampusEncounter {
     ServerLevel level = player.level();
     Krampus mob = EntityTypeRegistry.KRAMPUS.get().create(level, EntitySpawnReason.EVENT);
     if (mob != null && player.isAlive() && !player.isSpectator() && !player.isCreative()) {
-      if (player.isSleeping() && player.getSleepingPos().isPresent()) {
-        BlockPos bed = player.getSleepingPos().get();
-        BlockState state = level.getBlockState(bed);
-        if (state.getBlock() instanceof BedBlock) {
-          Direction outward = state.getValue(BedBlock.FACING).getOpposite();
-          BlockPos foot = state.getValue(BedBlock.PART) == BedPart.HEAD ? bed.relative(outward) : bed;
-          BlockPos preferred = foot.relative(outward, 2);
-          for (BlockPos candidate : new BlockPos[]{preferred, preferred.relative(outward.getClockWise()), preferred.relative(outward.getCounterClockWise()), foot.relative(outward)}) {
-            if ((!candidate.equals(preferred) || level.getBlockState(foot.relative(outward)).isAir()) && safePosition(mob, level, player, candidate)) {
-              return mob.appear(player, karma);
-            }
-          }
-        }
+      if (player.isSleeping() && positionByBed(mob, level, player)) {
+        return mob.appear(player, karma);
       }
       double start = level.getRandom().nextDouble() * Math.PI * 2;
       for (int radius = player.isSleeping() ? 3 : 7; radius <= 15; radius += 2) {
@@ -69,6 +59,32 @@ public final class KrampusEncounter {
       }
     }
     return null;
+  }
+
+  /**
+   * Tries the preferred spot beyond the foot of the bed before the adjacent alternatives.
+   *
+   * @param mob unspawned manifestation.
+   * @param level target world.
+   * @param player sleeping target.
+   * @return whether the mob was positioned at the bedside.
+   */
+  private static boolean positionByBed(Krampus mob, ServerLevel level, ServerPlayer player) {
+    if (player.getSleepingPos().isPresent()) {
+      BlockPos bed = player.getSleepingPos().get();
+      BlockState state = level.getBlockState(bed);
+      if (state.getBlock() instanceof BedBlock) {
+        Direction outward = state.getValue(HorizontalDirectionalBlock.FACING).getOpposite();
+        BlockPos foot = state.getValue(BedBlock.PART) == BedPart.HEAD ? bed.relative(outward) : bed;
+        BlockPos preferred = foot.relative(outward, 2);
+        for (BlockPos candidate : new BlockPos[]{preferred, preferred.relative(outward.getClockWise()), preferred.relative(outward.getCounterClockWise()), foot.relative(outward)}) {
+          if ((!candidate.equals(preferred) || level.getBlockState(foot.relative(outward)).isAir()) && safePosition(mob, level, player, candidate)) {
+            return true;
+          }
+        }
+      }
+    }
+    return false;
   }
 
   /**

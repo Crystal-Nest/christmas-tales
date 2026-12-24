@@ -119,12 +119,10 @@ public final class GiftBlock extends BaseEntityBlock {
 
   @Override
   protected @NonNull InteractionResult useWithoutItem(@NonNull BlockState state, @NonNull Level level, @NonNull BlockPos pos, @NonNull Player player, @NonNull BlockHitResult hitResult) {
-    if (player instanceof ServerPlayer serverPlayer && level.getBlockEntity(pos) instanceof GiftBlockEntity storage && !player.isSpectator()) {
-      if (!player.isShiftKeyDown()) {
-        ItemStack item = storage.item();
-        if (level.removeBlock(pos, false)) {
-          Gifts.open(serverPlayer, item);
-        }
+    if (player instanceof ServerPlayer serverPlayer && level.getBlockEntity(pos) instanceof GiftBlockEntity storage && !player.isSpectator() && !player.isShiftKeyDown()) {
+      ItemStack item = storage.item();
+      if (level.removeBlock(pos, false)) {
+        Gifts.open(serverPlayer, item);
       }
     }
     return player.isShiftKeyDown() ? InteractionResult.PASS : InteractionResult.SUCCESS;

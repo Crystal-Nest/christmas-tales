@@ -91,7 +91,7 @@ public final class TreeTopperBlock extends BaseEntityBlock {
    * @param pos clicked block.
    * @return the topper location, or {@code null} if this is not a Christmas tree trunk.
    */
-  public static @Nullable BlockPos aboveTrunk(Level world, BlockPos pos) {
+  public static @Nullable BlockPos aboveTrunk(BlockGetter world, BlockPos pos) {
     BlockPos current = pos;
     for (int height = 0; height <= TreeShape.MAX_LEVEL + 3; height++) {
       BlockState state = world.getBlockState(current);
