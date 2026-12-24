@@ -54,7 +54,7 @@ public final class ThrownCoal extends ThrowableItemProjectile {
    * @param type registered projectile type.
    * @param level world containing the projectile.
    */
-  public ThrownCoal(EntityType<? extends ThrownCoal> type, Level level) {
+  public ThrownCoal(EntityType<ThrownCoal> type, Level level) {
     super(type, level);
   }
 

@@ -58,7 +58,7 @@ public final class SeatedPose {
    * @return number of rest loops.
    */
   public static int loops(long seed, int interval) {
-    return 1 + (int) (RandomSupport.mixStafford13(seed + interval) & 3);
+    return 1 + (int) (new RandomSupport.Seed128bit(seed + interval, 0).mixed().seedLo() & 3);
   }
 
   /**

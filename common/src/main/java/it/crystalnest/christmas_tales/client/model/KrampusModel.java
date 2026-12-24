@@ -118,7 +118,7 @@ public final class KrampusModel extends EntityModel<KrampusRenderState> {
     PartDefinition leftFinger1Tip = leftFinger1.addOrReplaceChild("left_finger_1_tip", CubeListBuilder.create(), PartPose.offset(0.7F, 3.0F, 0.0F));
     leftFinger1Tip.addOrReplaceChild("left_first_claw", CubeListBuilder.create().texOffs(32, 68).addBox(-0.8222F, -0.3544F, -0.6F, 1.0F, 3.0F, 1.0F, new CubeDeformation(-0.01F)), PartPose.offsetAndRotation(0.0F, 0.2F, 0.1F, 0.0F, 0.0F, 0.48F));
     PartDefinition leftFinger2 = leftArm.addOrReplaceChild("left_finger_2", CubeListBuilder.create(), PartPose.offset(0.0F, 18.2F, -2.0F));
-    leftFinger2.addOrReplaceChild("left_second_digit", CubeListBuilder.create().texOffs(40, 68).addBox(-0.1378F, -0.0527F, -0.5F, 1.0F, 3.0F, 1.0F, CubeDeformation.NONE), PartPose.offsetAndRotation(0.0F, 0.0F, 0.0F, -3.1416F, 1.4835F, 3.1416F));
+    leftFinger2.addOrReplaceChild("left_second_digit", CubeListBuilder.create().texOffs(40, 68).addBox(-0.1378F, -0.0527F, -0.5F, 1.0F, 3.0F, 1.0F, CubeDeformation.NONE), PartPose.offsetAndRotation(0.0F, 0.0F, 0.0F, -Mth.PI, 1.4835F, Mth.PI));
     PartDefinition leftFinger2Tip = leftFinger2.addOrReplaceChild("left_finger_2_tip", CubeListBuilder.create(), PartPose.offset(-0.1F, 2.7F, -0.3F));
     leftFinger2Tip.addOrReplaceChild("left_second_claw", CubeListBuilder.create().texOffs(44, 68).addBox(-0.2292F, -0.5286F, -3.5349F, 1.0F, 3.0F, 1.0F, new CubeDeformation(-0.01F)), PartPose.offsetAndRotation(3.1F, 0.2F, 0.0F, 1.758F, 1.0836F, 1.7367F));
     PartDefinition leftFinger3 = leftArm.addOrReplaceChild("left_finger_3", CubeListBuilder.create().texOffs(12, 65).addBox(0.0622F, -0.0527F, -0.5F, 1.0F, 4.0F, 1.0F, CubeDeformation.NONE), PartPose.offset(2.3F, 18.2F, 0.0F));
@@ -132,7 +132,7 @@ public final class KrampusModel extends EntityModel<KrampusRenderState> {
     PartDefinition rightFinger1Tip = rightFinger1.addOrReplaceChild("right_finger_1_tip", CubeListBuilder.create(), PartPose.offset(-0.2F, 2.8F, 0.5F));
     rightFinger1Tip.addOrReplaceChild("right_first_claw", CubeListBuilder.create().texOffs(12, 70).addBox(-0.6837F, -0.0883F, -0.4F, 1.0F, 3.0F, 1.0F, new CubeDeformation(-0.01F)), PartPose.offsetAndRotation(1.0F, 0.0F, 0.0F, 0.0F, 0.0F, 0.48F));
     PartDefinition rightFinger2 = rightArm.addOrReplaceChild("right_finger_2", CubeListBuilder.create(), PartPose.offset(0.0F, 18.0F, 1.8F));
-    rightFinger2.addOrReplaceChild("right_second_digit", CubeListBuilder.create().texOffs(66, 69).addBox(-0.1378F, -0.0527F, -0.5F, 1.0F, 3.0F, 1.0F, CubeDeformation.NONE), PartPose.offsetAndRotation(0.0F, 0.0F, 0.0F, 3.1416F, -1.4835F, 3.1416F));
+    rightFinger2.addOrReplaceChild("right_second_digit", CubeListBuilder.create().texOffs(66, 69).addBox(-0.1378F, -0.0527F, -0.5F, 1.0F, 3.0F, 1.0F, CubeDeformation.NONE), PartPose.offsetAndRotation(0.0F, 0.0F, 0.0F, Mth.PI, -1.4835F, Mth.PI));
     PartDefinition rightFinger2Tip = rightFinger2.addOrReplaceChild("right_finger_2_tip", CubeListBuilder.create(), PartPose.offset(0.0F, 2.9F, 0.8F));
     rightFinger2Tip.addOrReplaceChild(
       "right_second_claw",
@@ -186,7 +186,7 @@ public final class KrampusModel extends EntityModel<KrampusRenderState> {
     PartDefinition leftFinger1Tip = leftFinger1.addOrReplaceChild("left_finger_1_tip", CubeListBuilder.create(), PartPose.offset(0.0F, 3.4F, 0.1F));
     leftFinger1Tip.addOrReplaceChild("left_first_claw", CubeListBuilder.create().texOffs(32, 68).addBox(-0.8222F, -0.3544F, -0.6F, 1.0F, 3.0F, 1.0F, new CubeDeformation(-0.01F)), PartPose.offsetAndRotation(0.0F, 0.0F, 0.0F, 0.0F, 0.0F, 0.48F));
     PartDefinition leftFinger2 = leftArm.addOrReplaceChild("left_finger_2", CubeListBuilder.create(), PartPose.offset(0.0F, 18.2F, -2.0F));
-    leftFinger2.addOrReplaceChild("left_second_digit", CubeListBuilder.create().texOffs(40, 68).addBox(-0.1378F, -0.0527F, -0.5F, 1.0F, 3.0F, 1.0F, CubeDeformation.NONE), PartPose.offsetAndRotation(0.0F, 0.0F, 0.0F, -3.1416F, 1.4835F, 3.1416F));
+    leftFinger2.addOrReplaceChild("left_second_digit", CubeListBuilder.create().texOffs(40, 68).addBox(-0.1378F, -0.0527F, -0.5F, 1.0F, 3.0F, 1.0F, CubeDeformation.NONE), PartPose.offsetAndRotation(0.0F, 0.0F, 0.0F, -Mth.PI, 1.4835F, Mth.PI));
     PartDefinition leftFinger2Tip = leftFinger2.addOrReplaceChild("left_finger_2_tip", CubeListBuilder.create(), PartPose.offset(-0.2F, 2.9F, -0.3F));
     leftFinger2Tip.addOrReplaceChild("left_second_claw", CubeListBuilder.create().texOffs(44, 68).addBox(-0.4766F, -0.3998F, -0.347F, 1.0F, 3.0F, 1.0F, new CubeDeformation(-0.01F)), PartPose.offsetAndRotation(0.0F, 0.0F, 0.0F, 1.758F, 1.0836F, 1.7367F));
     PartDefinition leftFinger3 = leftArm.addOrReplaceChild("left_finger_3", CubeListBuilder.create().texOffs(12, 65).addBox(0.0622F, -0.0527F, -0.5F, 1.0F, 4.0F, 1.0F, CubeDeformation.NONE), PartPose.offset(2.3F, 18.2F, 0.0F));
@@ -200,7 +200,7 @@ public final class KrampusModel extends EntityModel<KrampusRenderState> {
     PartDefinition rightFinger1Tip = rightFinger1.addOrReplaceChild("right_finger_1_tip", CubeListBuilder.create(), PartPose.offset(3.0F, 2.8F, -0.1F));
     rightFinger1Tip.addOrReplaceChild("right_first_claw", CubeListBuilder.create().texOffs(12, 70).addBox(-0.6837F, -0.0883F, -0.4F, 1.0F, 3.0F, 1.0F, new CubeDeformation(-0.01F)), PartPose.offsetAndRotation(0.0F, 0.0F, 0.0F, 0.0F, 0.0F, 0.48F));
     PartDefinition rightFinger2 = rightArm.addOrReplaceChild("right_finger_2", CubeListBuilder.create(), PartPose.offset(0.0F, 18.0F, 1.8F));
-    rightFinger2.addOrReplaceChild("right_second_digit", CubeListBuilder.create().texOffs(66, 69).addBox(-0.1378F, -0.0527F, -0.5F, 1.0F, 3.0F, 1.0F, CubeDeformation.NONE), PartPose.offsetAndRotation(0.0F, 0.0F, 0.0F, 3.1416F, -1.4835F, 3.1416F));
+    rightFinger2.addOrReplaceChild("right_second_digit", CubeListBuilder.create().texOffs(66, 69).addBox(-0.1378F, -0.0527F, -0.5F, 1.0F, 3.0F, 1.0F, CubeDeformation.NONE), PartPose.offsetAndRotation(0.0F, 0.0F, 0.0F, Mth.PI, -1.4835F, Mth.PI));
     PartDefinition rightFinger2Tip = rightFinger2.addOrReplaceChild("right_finger_2_tip", CubeListBuilder.create(), PartPose.offset(3.0F, 2.9F, 0.8F));
     rightFinger2Tip.addOrReplaceChild(
       "right_second_claw",

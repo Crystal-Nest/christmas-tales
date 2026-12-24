@@ -32,6 +32,14 @@ public final class GiftBlockEntity extends BlockEntity {
   private volatile int tint = -1;
 
   /**
+   * @param pos block position.
+   * @param state current block state.
+   */
+  public GiftBlockEntity(BlockPos pos, BlockState state) {
+    super(BlockEntityRegistry.GIFT.get(), pos, state);
+  }
+
+  /**
    * Returns the opaque paper color.
    *
    * @return ARGB value.
@@ -50,14 +58,6 @@ public final class GiftBlockEntity extends BlockEntity {
   @Override
   public ClientboundBlockEntityDataPacket getUpdatePacket() {
     return ClientboundBlockEntityDataPacket.create(this);
-  }
-
-  /**
-   * @param pos block position.
-   * @param state current block state.
-   */
-  public GiftBlockEntity(BlockPos pos, BlockState state) {
-    super(BlockEntityRegistry.GIFT.get(), pos, state);
   }
 
   /**

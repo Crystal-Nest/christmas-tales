@@ -6,6 +6,7 @@ import com.mojang.serialization.codecs.RecordCodecBuilder;
 import net.minecraft.util.RandomSource;
 
 import java.util.List;
+import java.util.regex.Pattern;
 
 /**
  * Gift intervals.
@@ -18,6 +19,11 @@ public record GiftBands(Interpolation interpolation, List<Band> bands) {
    * Reserved name of the vanilla loot table for negative karma.
    */
   public static final String NAUGHTY = "naughty";
+
+  /**
+   * Allowed characters in a gift band name.
+   */
+  private static final Pattern BAND_NAME = Pattern.compile("[a-z0-9_]+");
 
   /**
    * Codec for the gift intervals.
@@ -103,7 +109,7 @@ public record GiftBands(Interpolation interpolation, List<Band> bands) {
      * @return the validated definition or its rejection reason.
      */
     private DataResult<Band> validate() {
-      if (NAUGHTY.equals(name) || !name.matches("[a-z0-9_]+") || min >= max) {
+      if (NAUGHTY.equals(name) || !BAND_NAME.matcher(name).matches() || min >= max) {
         return DataResult.error(() -> "Invalid band " + name);
       }
       return DataResult.success(this);
