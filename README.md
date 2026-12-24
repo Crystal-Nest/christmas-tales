@@ -80,6 +80,34 @@ See the [data pack guide](https://github.com/Crystal-Nest/christmas-tales/wiki/C
 
 **Gaiezza** created the artwork, models, textures and keyframe animations for Christmas Tales.
 
+Sound effects include samples from the following CC0 recordings on Freesound.
+
+| Creator | Recording |
+| --- | --- |
+| anwul | [Monster.wav](https://freesound.org/s/185366/) |
+| BrianJamesLong | [The Bells of Santa Claus](https://freesound.org/people/BrianJamesLong/sounds/330415/) |
+| Cloud-10 | [Ho Ho Ho, Merry Christmas!](https://freesound.org/s/536245/) |
+| Colin.LeBlanc.Sound | [Warhorn C#3](https://freesound.org/s/797717/) |
+| CSStudios | [Scorpions_Death](https://freesound.org/s/871502/) |
+| CVLTIV8R | [Creature Monster Alien Vocal FX.wav](https://freesound.org/s/803044/) |
+| CyanKingstonLBP | [Cyan Titan - Giant or Monster death sound 1A](https://freesound.org/s/748550/) |
+| denao270 | [Throwing / Whip Effect](https://freesound.org/s/346373/) |
+| discofield | [Brick crash](https://freesound.org/s/711656/) |
+| discofield | [Stone crash](https://freesound.org/s/711657/) |
+| FunWithSound | [Paper Tear.MP3](https://freesound.org/s/367684/) |
+| giddster | [Monster scream 4](https://freesound.org/s/416053/) |
+| IchBinChrist | [Bellowing deer - Animal - Nature - Hirsch - Röhren - Tiere - Wald](https://freesound.org/s/407631/) |
+| janbezouska | [Monster Barking Creature.wav](https://freesound.org/s/545335/) |
+| Johnny25225 | [MonsterSynthesizedGrowl_04](https://freesound.org/s/718009/) |
+| juanto9889 | [monster_scream.wav](https://freesound.org/s/696331/) |
+| mango777 | [monster_surprised.ogg](https://freesound.org/s/547366/) |
+| motchka | [baby deer3.wav](https://freesound.org/s/369796/) |
+| mrickey13 | [Throw/Swipe](https://freesound.org/s/515625/) |
+| NicknameLarry | [Scary Monster Roar #2](https://freesound.org/s/489901/) |
+| surfaceknight68 | [Monster Chase Grunts](https://freesound.org/s/432197/) |
+
+The gift sounds also use [Wrapping Paper Rustle](https://pixabay.com/sound-effects/film-special-effects-wrapping-paper-rustle-72405/) by Eipeiknip (Freesound) from Pixabay, under the [Pixabay Content License](https://pixabay.com/service/license-summary/).
+
 </details>
 
 ## 📜 **License and right of use**
