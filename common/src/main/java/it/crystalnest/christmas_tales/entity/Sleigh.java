@@ -31,6 +31,7 @@ import net.minecraft.world.phys.Vec3;
 import org.jspecify.annotations.NonNull;
 import org.jspecify.annotations.Nullable;
 
+import java.util.Collection;
 import java.util.List;
 import java.util.UUID;
 
@@ -68,7 +69,7 @@ public final class Sleigh extends Entity {
    * @param type registered sleigh type.
    * @param level world containing the vehicle.
    */
-  public Sleigh(EntityType<? extends Sleigh> type, Level level) {
+  public Sleigh(EntityType<Sleigh> type, Level level) {
     super(type, level);
     noPhysics = true;
     setNoGravity(true);
@@ -82,7 +83,7 @@ public final class Sleigh extends Entity {
    * @param listeners eligible group members.
    * @return the active vehicle, or {@code null} if there is no safe loaded route.
    */
-  public static @Nullable Sleigh launch(ServerPlayer anchor, List<ServerPlayer> listeners) {
+  public static @Nullable Sleigh launch(ServerPlayer anchor, Collection<ServerPlayer> listeners) {
     ServerLevel level = anchor.level();
     Route path = Route.choose(anchor, GameplayReloadListener.get(level.getServer()).encounters().santa());
     if (path != null) {

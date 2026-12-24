@@ -29,7 +29,7 @@ public final class SantaClaus extends PathfinderMob {
    * @param type entity type used to create Santa Claus.
    * @param level level containing the entity.
    */
-  public SantaClaus(EntityType<? extends SantaClaus> type, Level level) {
+  public SantaClaus(EntityType<SantaClaus> type, Level level) {
     super(type, level);
     setPersistenceRequired();
   }
