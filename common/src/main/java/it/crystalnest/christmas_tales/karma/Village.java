@@ -9,7 +9,6 @@ import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.world.entity.animal.allay.Allay;
 import net.minecraft.world.entity.npc.villager.Villager;
-import net.minecraft.world.entity.npc.villager.VillagerData;
 import net.minecraft.world.entity.raid.Raid;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.state.BlockState;
@@ -54,18 +53,15 @@ public final class Village {
   }
 
   /**
-   * Records the first trade to cross this career threshold before the delayed promotion animation.
+   * Awards the trading player once for each career level reached by the villager.
    *
    * @param villager merchant.
-   * @param previousXp experience before the transaction.
+   * @param previousRank career level before the transaction.
    */
-  public static void trade(Villager villager, int previousXp) {
+  public static void trade(Villager villager, int previousRank) {
     int rank = villager.getVillagerData().level();
-    if (VillagerData.canLevelUp(rank) && villager.getTradingPlayer() instanceof ServerPlayer player) {
-      int threshold = VillagerData.getMaxXpPerLevel(rank);
-      if (previousXp < threshold && villager.getVillagerXp() >= threshold && villager.addTag("christmas_tales_rank_" + (rank + 1))) {
-        Karma.award(player, KarmaAction.PROMOTE_VILLAGER);
-      }
+    if (rank > previousRank && villager.getTradingPlayer() instanceof ServerPlayer player && villager.addTag("christmas_tales_rank_" + rank)) {
+      Karma.award(player, KarmaAction.PROMOTE_VILLAGER);
     }
   }
 

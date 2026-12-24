@@ -14,7 +14,7 @@ import org.spongepowered.asm.mixin.Mixin;
 public abstract class VillagerMixin {
   /**
    * Wraps the method {@link Villager#rewardTradeXp(MerchantOffer)}.<br>
-   * Compares experience before and after the completed trade.
+   * Compares career levels before and after the completed trade.
    *
    * @param offer traded offer.
    * @param original vanilla experience award.
@@ -22,8 +22,8 @@ public abstract class VillagerMixin {
   @WrapMethod(method = "rewardTradeXp")
   private void wrapRewardTradeXp(MerchantOffer offer, Operation<Void> original) {
     Villager villager = (Villager) (Object) this;
-    int previousXp = villager.getVillagerXp();
+    int previousRank = villager.getVillagerData().level();
     original.call(offer);
-    Village.trade(villager, previousXp);
+    Village.trade(villager, previousRank);
   }
 }
