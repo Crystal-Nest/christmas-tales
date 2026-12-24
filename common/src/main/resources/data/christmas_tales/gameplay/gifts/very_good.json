@@ -1,0 +1,477 @@
+{
+  "empty": {
+    "minimum": 48,
+    "weight": 10
+  },
+  "entries": [
+    {
+      "item": "minecraft:copper_ingot",
+      "weight": 90,
+      "min": 8,
+      "max": 24
+    },
+    {
+      "item": "minecraft:iron_ingot",
+      "weight": 90,
+      "min": 8,
+      "max": 24
+    },
+    {
+      "item": "minecraft:redstone",
+      "weight": 90,
+      "min": 8,
+      "max": 24
+    },
+    {
+      "item": "minecraft:lapis_lazuli",
+      "weight": 90,
+      "min": 8,
+      "max": 24
+    },
+    {
+      "item": "minecraft:gold_ingot",
+      "weight": 70,
+      "min": 6,
+      "max": 16
+    },
+    {
+      "item": "minecraft:amethyst_shard",
+      "weight": 70,
+      "min": 8,
+      "max": 20
+    },
+    {
+      "item": "minecraft:emerald",
+      "weight": 70,
+      "min": 8,
+      "max": 20
+    },
+    {
+      "item": "minecraft:ender_pearl",
+      "weight": 70,
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "minecraft:diamond",
+      "weight": 100,
+      "min": 3,
+      "max": 8
+    },
+    {
+      "item": "minecraft:golden_carrot",
+      "weight": 80,
+      "min": 4,
+      "max": 8
+    },
+    {
+      "item": "minecraft:golden_apple",
+      "weight": 58,
+      "min": 1,
+      "max": 3
+    },
+    {
+      "item": "minecraft:heart_of_the_sea",
+      "weight": 2,
+      "min": 1,
+      "max": 1
+    },
+    {
+      "item": "minecraft:netherite_scrap",
+      "weight": 30,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "item": "minecraft:enchanted_golden_apple",
+      "weight": 6,
+      "min": 1,
+      "max": 1
+    },
+    {
+      "item": "minecraft:nether_star",
+      "weight": 1,
+      "min": 1,
+      "max": 1
+    },
+    {
+      "item": "minecraft:totem_of_undying",
+      "weight": 4,
+      "min": 1,
+      "max": 1
+    },
+    {
+      "item": "minecraft:diamond_pickaxe",
+      "weight": 36,
+      "min": 1,
+      "max": 1,
+      "enchant": "tool"
+    },
+    {
+      "item": "minecraft:diamond_axe",
+      "weight": 36,
+      "min": 1,
+      "max": 1,
+      "enchant": "tool"
+    },
+    {
+      "item": "minecraft:diamond_shovel",
+      "weight": 36,
+      "min": 1,
+      "max": 1,
+      "enchant": "tool"
+    },
+    {
+      "item": "minecraft:diamond_hoe",
+      "weight": 36,
+      "min": 1,
+      "max": 1,
+      "enchant": "tool"
+    },
+    {
+      "item": "minecraft:diamond_sword",
+      "weight": 36,
+      "min": 1,
+      "max": 1,
+      "enchant": "weapon"
+    },
+    {
+      "item": "minecraft:netherite_pickaxe",
+      "weight": 4,
+      "min": 1,
+      "max": 1,
+      "enchant": "tool"
+    },
+    {
+      "item": "minecraft:netherite_axe",
+      "weight": 4,
+      "min": 1,
+      "max": 1,
+      "enchant": "tool"
+    },
+    {
+      "item": "minecraft:netherite_shovel",
+      "weight": 4,
+      "min": 1,
+      "max": 1,
+      "enchant": "tool"
+    },
+    {
+      "item": "minecraft:netherite_hoe",
+      "weight": 4,
+      "min": 1,
+      "max": 1,
+      "enchant": "tool"
+    },
+    {
+      "item": "minecraft:netherite_sword",
+      "weight": 4,
+      "min": 1,
+      "max": 1,
+      "enchant": "weapon"
+    },
+    {
+      "item": "minecraft:diamond_helmet",
+      "weight": 36,
+      "min": 1,
+      "max": 1,
+      "enchant": "armor"
+    },
+    {
+      "item": "minecraft:diamond_chestplate",
+      "weight": 36,
+      "min": 1,
+      "max": 1,
+      "enchant": "armor"
+    },
+    {
+      "item": "minecraft:diamond_leggings",
+      "weight": 36,
+      "min": 1,
+      "max": 1,
+      "enchant": "armor"
+    },
+    {
+      "item": "minecraft:diamond_boots",
+      "weight": 36,
+      "min": 1,
+      "max": 1,
+      "enchant": "armor"
+    },
+    {
+      "item": "minecraft:netherite_helmet",
+      "weight": 4,
+      "min": 1,
+      "max": 1,
+      "enchant": "armor"
+    },
+    {
+      "item": "minecraft:netherite_chestplate",
+      "weight": 4,
+      "min": 1,
+      "max": 1,
+      "enchant": "armor"
+    },
+    {
+      "item": "minecraft:netherite_leggings",
+      "weight": 4,
+      "min": 1,
+      "max": 1,
+      "enchant": "armor"
+    },
+    {
+      "item": "minecraft:netherite_boots",
+      "weight": 4,
+      "min": 1,
+      "max": 1,
+      "enchant": "armor"
+    },
+    {
+      "item": "minecraft:bow",
+      "weight": 36,
+      "min": 1,
+      "max": 1,
+      "enchant": "weapon"
+    },
+    {
+      "item": "minecraft:crossbow",
+      "weight": 36,
+      "min": 1,
+      "max": 1,
+      "enchant": "weapon"
+    },
+    {
+      "item": "minecraft:trident",
+      "weight": 32,
+      "min": 1,
+      "max": 1,
+      "enchant": "weapon"
+    },
+    {
+      "item": "minecraft:shield",
+      "weight": 32,
+      "min": 1,
+      "max": 1,
+      "enchant": "utility"
+    },
+    {
+      "item": "minecraft:enchanted_book",
+      "weight": 118,
+      "min": 1,
+      "max": 1,
+      "enchant": "book"
+    }
+  ],
+  "enchantments": {
+    "tool": {
+      "rolls": 2,
+      "chance": 1,
+      "choices": [
+        {
+          "id": "minecraft:efficiency",
+          "min": 4,
+          "max": 5,
+          "weight": 1
+        },
+        {
+          "id": "minecraft:unbreaking",
+          "min": 3,
+          "max": 3,
+          "weight": 1
+        },
+        {
+          "id": "minecraft:fortune",
+          "min": 3,
+          "max": 3,
+          "weight": 1
+        }
+      ]
+    },
+    "weapon": {
+      "rolls": 2,
+      "chance": 1,
+      "choices": [
+        {
+          "id": "minecraft:sharpness",
+          "min": 4,
+          "max": 5,
+          "weight": 1
+        },
+        {
+          "id": "minecraft:power",
+          "min": 4,
+          "max": 5,
+          "weight": 1
+        },
+        {
+          "id": "minecraft:unbreaking",
+          "min": 3,
+          "max": 3,
+          "weight": 1
+        },
+        {
+          "id": "minecraft:quick_charge",
+          "min": 3,
+          "max": 3,
+          "weight": 1
+        },
+        {
+          "id": "minecraft:piercing",
+          "min": 4,
+          "max": 4,
+          "weight": 1
+        },
+        {
+          "id": "minecraft:multishot",
+          "min": 1,
+          "max": 1,
+          "weight": 1
+        },
+        {
+          "id": "minecraft:loyalty",
+          "min": 3,
+          "max": 3,
+          "weight": 1
+        },
+        {
+          "id": "minecraft:flame",
+          "min": 1,
+          "max": 1,
+          "weight": 1
+        }
+      ]
+    },
+    "armor": {
+      "rolls": 2,
+      "chance": 1,
+      "choices": [
+        {
+          "id": "minecraft:protection",
+          "min": 4,
+          "max": 4,
+          "weight": 1
+        },
+        {
+          "id": "minecraft:unbreaking",
+          "min": 3,
+          "max": 3,
+          "weight": 1
+        },
+        {
+          "id": "minecraft:feather_falling",
+          "min": 4,
+          "max": 4,
+          "weight": 1
+        },
+        {
+          "id": "minecraft:respiration",
+          "min": 3,
+          "max": 3,
+          "weight": 1
+        },
+        {
+          "id": "minecraft:depth_strider",
+          "min": 3,
+          "max": 3,
+          "weight": 1
+        },
+        {
+          "id": "minecraft:soul_speed",
+          "min": 1,
+          "max": 3,
+          "weight": 1
+        }
+      ]
+    },
+    "utility": {
+      "rolls": 2,
+      "chance": 1,
+      "choices": [
+        {
+          "id": "minecraft:unbreaking",
+          "min": 3,
+          "max": 3,
+          "weight": 1
+        },
+        {
+          "id": "minecraft:luck_of_the_sea",
+          "min": 3,
+          "max": 3,
+          "weight": 1
+        },
+        {
+          "id": "minecraft:lure",
+          "min": 3,
+          "max": 3,
+          "weight": 1
+        }
+      ]
+    },
+    "book": {
+      "rolls": 1,
+      "chance": 1.0,
+      "choices": [
+        {
+          "id": "minecraft:efficiency",
+          "min": 4,
+          "max": 5,
+          "weight": 10
+        },
+        {
+          "id": "minecraft:protection",
+          "min": 4,
+          "max": 4,
+          "weight": 10
+        },
+        {
+          "id": "minecraft:power",
+          "min": 4,
+          "max": 5,
+          "weight": 10
+        },
+        {
+          "id": "minecraft:unbreaking",
+          "min": 3,
+          "max": 3,
+          "weight": 10
+        },
+        {
+          "id": "minecraft:sharpness",
+          "min": 4,
+          "max": 5,
+          "weight": 10
+        },
+        {
+          "id": "minecraft:fortune",
+          "min": 3,
+          "max": 3,
+          "weight": 10
+        },
+        {
+          "id": "minecraft:aqua_affinity",
+          "min": 1,
+          "max": 1,
+          "weight": 10
+        },
+        {
+          "id": "minecraft:soul_speed",
+          "min": 1,
+          "max": 3,
+          "weight": 10
+        },
+        {
+          "id": "minecraft:silk_touch",
+          "min": 1,
+          "max": 1,
+          "weight": 10
+        },
+        {
+          "id": "minecraft:mending",
+          "min": 1,
+          "max": 1,
+          "weight": 1
+        }
+      ]
+    }
+  }
+}

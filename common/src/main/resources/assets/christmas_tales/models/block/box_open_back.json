@@ -1,0 +1,99 @@
+{
+  "parent": "minecraft:block/block",
+  "elements": [
+    {
+      "from": [
+        0,
+        15.96,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            8.25,
+            4,
+            12.25,
+            8
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        16,
+        0
+      ],
+      "to": [
+        1,
+        16.05,
+        16
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            8.25,
+            4,
+            12.25,
+            8
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        16,
+        15
+      ],
+      "to": [
+        16,
+        16.05,
+        16
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            8.25,
+            4,
+            12.25,
+            8
+          ],
+          "texture": "#0"
+        }
+      }
+    }
+  ],
+  "textures": {
+    "0": "christmas_tales:block/gift_box",
+    "particle": "#0"
+  },
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -0.55556,
+        -12
+      ],
+      "scale": [
+        0.588235,
+        0.555556,
+        0.588235
+      ]
+    }
+  },
+  "gui_light": "front"
+}

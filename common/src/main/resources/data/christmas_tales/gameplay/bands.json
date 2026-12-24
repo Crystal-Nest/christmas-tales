@@ -1,0 +1,35 @@
+{
+  "interpolation": "linear",
+  "bands": [
+    {
+      "name": "neutral",
+      "min": -5,
+      "max": 15
+    },
+    {
+      "name": "kind",
+      "min": 5,
+      "max": 35
+    },
+    {
+      "name": "nice",
+      "min": 25,
+      "max": 55
+    },
+    {
+      "name": "good",
+      "min": 45,
+      "max": 75
+    },
+    {
+      "name": "very_good",
+      "min": 65,
+      "max": 95
+    },
+    {
+      "name": "exemplary",
+      "min": 85,
+      "max": 100
+    }
+  ]
+}

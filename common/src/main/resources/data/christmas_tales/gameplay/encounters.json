@@ -1,0 +1,73 @@
+{
+  "midnight_grace": 600,
+  "santa": {
+    "pass_delay": 400,
+    "group_radius": 64,
+    "pass_duration": 480,
+    "min_altitude": 35,
+    "max_altitude": 50,
+    "min_offset": 20,
+    "max_offset": 35
+  },
+  "krampus": {
+    "delay": 300,
+    "chance": {
+      "zero_at": 0,
+      "certain_at": -90,
+      "interpolation": "smoothstep"
+    },
+    "health": 250,
+    "melee_damage": 15,
+    "coal_damage": 6,
+    "power": [
+      {
+        "at": 100,
+        "multiplier": 1,
+        "fireproof": false,
+        "knockback": 0,
+        "ignite_ticks": 0,
+        "soul_fire": false,
+        "exclusive": false
+      },
+      {
+        "at": -25,
+        "multiplier": 1.25,
+        "fireproof": true,
+        "knockback": 0,
+        "ignite_ticks": 0,
+        "soul_fire": false,
+        "exclusive": true
+      },
+      {
+        "at": -50,
+        "multiplier": 1.5,
+        "fireproof": true,
+        "knockback": 0.4,
+        "ignite_ticks": 0,
+        "soul_fire": false,
+        "exclusive": true
+      },
+      {
+        "at": -75,
+        "multiplier": 1.75,
+        "fireproof": true,
+        "knockback": 0.6,
+        "ignite_ticks": 80,
+        "soul_fire": false,
+        "exclusive": true
+      },
+      {
+        "at": -100,
+        "multiplier": 2,
+        "fireproof": true,
+        "knockback": 0.8,
+        "ignite_ticks": 120,
+        "soul_fire": true,
+        "exclusive": false
+      }
+    ],
+    "lose_sight": 300,
+    "lose_player": 100,
+    "retry_interval": 40
+  }
+}
