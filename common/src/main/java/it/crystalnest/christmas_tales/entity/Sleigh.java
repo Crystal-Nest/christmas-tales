@@ -212,7 +212,7 @@ public final class Sleigh extends Entity {
 
   /**
    * Renews a short-lived vanilla ticket around the vehicle, including the next chunk across a boundary.
-   * The ticket expires within 40 ticks of departure even if the flight is interrupted.
+   * The 40-tick timeout advances only when vanilla allows the ticket to expire.
    *
    * @param level world hosting the flight.
    */
