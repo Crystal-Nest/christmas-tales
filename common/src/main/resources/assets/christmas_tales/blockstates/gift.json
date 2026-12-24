@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "signed=false": {
+      "model": "christmas_tales:block/wrapped_gift"
+    },
+    "signed=true": {
+      "model": "christmas_tales:block/signed_gift"
+    }
+  }
+}

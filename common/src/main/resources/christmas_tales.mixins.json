@@ -3,11 +3,28 @@
   "minVersion": "0.8",
   "package": "${group}.${mod_id}.mixin",
   "compatibilityLevel": "JAVA_${java_version}",
-  "mixins": [],
-  "client": [],
+  "mixins": [
+    "AgeableMobMixin",
+    "BlockStateBaseMixin",
+    "BredAnimalsTriggerMixin",
+    "HealOrHarmMobEffectMixin",
+    "InventoryMenuMixin",
+    "LivingEntityMixin",
+    "PlayerMixin",
+    "PlayerTriggerMixin",
+    "RaidMixin",
+    "RegenerationMobEffectMixin",
+    "ServerPlayerGameModeMixin",
+    "ServerPlayerMixin",
+    "TameAnimalTriggerMixin",
+    "VillagerMixin",
+    "ZombieVillagerMixin"
+  ],
+  "client": [
+    "client.BundleMouseActionsMixin"
+  ],
   "server": [],
   "injectors": {
     "defaultRequire": 1
   }
 }
-

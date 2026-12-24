@@ -1,0 +1,63 @@
+{
+  "parent": "minecraft:block/block",
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4.25,
+            1,
+            8.25,
+            4
+          ],
+          "texture": "#0",
+          "tintindex": 1
+        },
+        "east": {
+          "uv": [
+            4.25,
+            5,
+            8.25,
+            8
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        }
+      }
+    }
+  ],
+  "textures": {
+    "0": "christmas_tales:block/gift_box",
+    "particle": "#0"
+  },
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -0.55556,
+        12
+      ],
+      "scale": [
+        0.588235,
+        0.555556,
+        0.588235
+      ]
+    }
+  },
+  "gui_light": "front"
+}

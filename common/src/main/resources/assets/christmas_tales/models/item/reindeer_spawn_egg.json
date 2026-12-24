@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "christmas_tales:item/reindeer_spawn_egg"
+  }
+}

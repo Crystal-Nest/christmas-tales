@@ -1,0 +1,8 @@
+{
+  "pitch": 1.25,
+  "break_sound": "christmas_tales:gift_break",
+  "step_sound": "minecraft:block.wool.step",
+  "place_sound": "christmas_tales:gift_place",
+  "hit_sound": "minecraft:block.wool.hit",
+  "fall_sound": "minecraft:block.wool.fall"
+}

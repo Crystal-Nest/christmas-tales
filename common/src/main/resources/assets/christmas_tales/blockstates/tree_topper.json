@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "active=false": {
+      "model": "christmas_tales:block/tree_topper"
+    },
+    "active=true": {
+      "model": "christmas_tales:block/tree_topper_lit"
+    }
+  }
+}
