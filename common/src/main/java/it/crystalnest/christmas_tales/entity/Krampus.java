@@ -123,7 +123,7 @@ public final class Krampus extends PathfinderMob {
    * @param type entity type.
    * @param level world containing the entity.
    */
-  public Krampus(EntityType<? extends Krampus> type, Level level) {
+  public Krampus(EntityType<Krampus> type, Level level) {
     super(type, level);
     setPersistenceRequired();
   }
@@ -281,17 +281,7 @@ public final class Krampus extends PathfinderMob {
       if (visible) {
         lastSeen = now;
       }
-      if (now >= wakeAt) {
-        if (player.isSleeping() && (wakeAt >= 0 || distanceToSqr(player) < 144)) {
-          player.stopSleepInBed(true, true);
-        }
-        wakeAt = -1;
-        if (getTarget() != player) {
-          setTarget(player);
-        }
-      } else {
-        getLookControl().setLookAt(player, 40, 40);
-      }
+      focusTarget(player, now);
       if (power.fireproof() && tickCount % 8 == 0) {
         level.sendParticles(power.soulFire() ? ParticleTypes.SOUL_FIRE_FLAME : ParticleTypes.SMOKE, getX(), getY(0.6), getZ(), 3, 0.45, 0.55, 0.45, 0.02);
       }
@@ -301,6 +291,26 @@ public final class Krampus extends PathfinderMob {
       if (absentSince < 0) {
         absentSince = now;
       }
+    }
+  }
+
+  /**
+   * Watches the sleeping player until the ambush delay expires, then resumes targeting.
+   *
+   * @param player intended target.
+   * @param now current game tick.
+   */
+  private void focusTarget(ServerPlayer player, long now) {
+    if (now >= wakeAt) {
+      if (player.isSleeping() && (wakeAt >= 0 || distanceToSqr(player) < 144)) {
+        player.stopSleepInBed(true, true);
+      }
+      wakeAt = -1;
+      if (getTarget() != player) {
+        setTarget(player);
+      }
+    } else {
+      getLookControl().setLookAt(player, 40, 40);
     }
   }
 

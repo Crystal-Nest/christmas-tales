@@ -125,12 +125,21 @@ final class Visit {
       confirmed = true;
     }
     long now = player.level().getGameTime();
-    if (ambush >= 0 && !morning && !resolved && now >= retry && (confirmed || hour < OverworldTime.MIDNIGHT)) {
-      if (player.isSleeping() ? player.getSleepTimer() >= SLEEP_DELAY : hour >= ambush) {
-        resolved = KrampusEncounter.manifest(player, order.score()) != null;
-        retry = now + rules.krampus().retryInterval();
-      }
+    if (ambush >= 0 && !morning && !resolved && now >= retry && (confirmed || hour < OverworldTime.MIDNIGHT) && readyForAmbush(player, hour)) {
+      resolved = KrampusEncounter.manifest(player, order.score()) != null;
+      retry = now + rules.krampus().retryInterval();
     }
+  }
+
+  /**
+   * Checks the sleep delay in bed or the scheduled encounter time while awake.
+   *
+   * @param player participant in this visit.
+   * @param hour current time of day in ticks.
+   * @return whether Krampus can appear now.
+   */
+  private boolean readyForAmbush(ServerPlayer player, long hour) {
+    return player.isSleeping() ? player.getSleepTimer() >= SLEEP_DELAY : hour >= ambush;
   }
 
   /**

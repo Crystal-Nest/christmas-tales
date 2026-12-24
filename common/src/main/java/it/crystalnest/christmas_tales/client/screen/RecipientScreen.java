@@ -104,8 +104,32 @@ public final class RecipientScreen extends Screen {
     int y = (height - 212) / 2;
     addRenderableWidget(new StringWidget(x, y, WIDTH, 9, title, font));
     String value = field == null ? "" : field.getValue();
+    field = createSearchField(x, y + 16);
+    field.setValue(value);
+    rows.clear();
+    for (int i = 0; i < PAGE_SIZE; i++) {
+      RecipientButton row = new RecipientButton(i);
+      row.setPosition(x + i % 2 * 149, y + 52 + i / 2 * 26);
+      rows.add(addRenderableWidget(row));
+    }
+    status = addRenderableWidget(new StringWidget(x, y + 40, WIDTH, 9, Component.empty(), font));
+    previous = addRenderableWidget(Button.builder(Component.translatable("gift.christmas_tales.previous"), _ -> display(page - 1)).bounds(x + 49, y + 161, 95, 20).build());
+    next = addRenderableWidget(Button.builder(Component.translatable("gift.christmas_tales.next"), _ -> display(page + 1)).bounds(x + 152, y + 161, 95, 20).build());
+    addRenderableWidget(Button.builder(Component.translatable("gui.cancel"), _ -> onClose()).bounds(x + 48, y + 192, 200, 20).build());
+    field.setResponder(text -> filter(text, 0));
+    filter(value, page);
+  }
+
+  /**
+   * Creates the recipient filter with a fixed area for the clear button.
+   *
+   * @param x left edge of the field.
+   * @param y top edge of the field.
+   * @return the registered search field.
+   */
+  private EditBox createSearchField(int x, int y) {
     Component hint = Component.translatable("gift.christmas_tales.name");
-    field = addRenderableWidget(new EditBox(font, x, y + 16, WIDTH, 20, hint) {
+    EditBox search = addRenderableWidget(new EditBox(font, x, y, WIDTH, 20, hint) {
       @Override
       public int getInnerWidth() {
         return super.getInnerWidth() - 18;
@@ -129,21 +153,9 @@ public final class RecipientScreen extends Screen {
         }
       }
     });
-    field.setMaxLength(32);
-    field.setHint(hint);
-    field.setValue(value);
-    rows.clear();
-    for (int i = 0; i < PAGE_SIZE; i++) {
-      RecipientButton row = new RecipientButton(i);
-      row.setPosition(x + i % 2 * 149, y + 52 + i / 2 * 26);
-      rows.add(addRenderableWidget(row));
-    }
-    status = addRenderableWidget(new StringWidget(x, y + 40, WIDTH, 9, Component.empty(), font));
-    previous = addRenderableWidget(Button.builder(Component.translatable("gift.christmas_tales.previous"), _ -> display(page - 1)).bounds(x + 49, y + 161, 95, 20).build());
-    next = addRenderableWidget(Button.builder(Component.translatable("gift.christmas_tales.next"), _ -> display(page + 1)).bounds(x + 152, y + 161, 95, 20).build());
-    addRenderableWidget(Button.builder(Component.translatable("gui.cancel"), _ -> onClose()).bounds(x + 48, y + 192, 200, 20).build());
-    field.setResponder(text -> filter(text, 0));
-    filter(value, page);
+    search.setMaxLength(32);
+    search.setHint(hint);
+    return search;
   }
 
   @Override

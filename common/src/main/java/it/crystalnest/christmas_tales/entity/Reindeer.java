@@ -68,7 +68,7 @@ public final class Reindeer extends Animal {
    * @param type entity type used to create a reindeer.
    * @param level level containing the entity.
    */
-  public Reindeer(EntityType<? extends Reindeer> type, Level level) {
+  public Reindeer(EntityType<Reindeer> type, Level level) {
     super(type, level);
   }
 

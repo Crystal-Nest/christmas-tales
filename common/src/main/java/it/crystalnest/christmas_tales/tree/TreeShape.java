@@ -5,7 +5,9 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.tags.BlockTags;
+import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 
@@ -73,12 +75,37 @@ public record TreeShape(int level, List<BlockPos> slots, List<BlockPos> empty, S
   /**
    * Tests availability without creating a chunk ticket.
    *
-   * @param world server level.
+   * @param world level to check.
    * @param star tree topper position.
    * @return whether the full envelope can be inspected.
    */
-  public static boolean loaded(ServerLevel world, BlockPos star) {
+  public static boolean loaded(LevelReader world, BlockPos star) {
     return world.hasChunksAt(star.offset(-MAX_LEVEL, -9, -MAX_LEVEL), star.offset(MAX_LEVEL, 0, MAX_LEVEL));
+  }
+
+  /**
+   * Counts complete layers of leaves below the top leaf.
+   *
+   * @param world blocks around the topper.
+   * @param star tree topper position.
+   * @return number of consecutive complete layers.
+   */
+  private static int canopyHeight(BlockGetter world, BlockPos star) {
+    int height = 0;
+    boolean complete = world.getBlockState(star.below()).is(BlockTags.LEAVES);
+    while (height < MAX_LEVEL && complete) {
+      BlockPos center = star.below(height + 2);
+      for (BlockPos offset : footprint(height + 1)) {
+        if (!world.getBlockState(center.offset(offset)).is(BlockTags.LEAVES)) {
+          complete = false;
+          break;
+        }
+      }
+      if (complete) {
+        height++;
+      }
+    }
+    return height;
   }
 
   /**
@@ -93,30 +120,17 @@ public record TreeShape(int level, List<BlockPos> slots, List<BlockPos> empty, S
       return new TreeShape(0, List.of(), List.of(), "dimension");
     }
     if (loaded(world, star)) {
-      int height = 0;
-      boolean complete = world.getBlockState(star.below()).is(BlockTags.LEAVES);
-      while (height < MAX_LEVEL && complete) {
-        BlockPos center = star.below(height + 2);
-        for (BlockPos offset : footprint(height + 1)) {
-          if (!world.getBlockState(center.offset(offset)).is(BlockTags.LEAVES)) {
-            complete = false;
-            break;
-          }
-        }
-        if (complete) {
-          height++;
-        }
-      }
+      int height = canopyHeight(world, star);
       if (height > 0) {
         BlockPos base = star.below(height + 4);
         List<BlockPos> positions = footprint(height).stream().map(base::offset).toList();
-        List<BlockPos> available = new ArrayList<>();
         for (int i = 2; i <= height + 4; i++) {
           BlockState log = world.getBlockState(star.below(i));
           if (!isTrunk(log)) {
             return new TreeShape(height, positions, List.of(), "trunk");
           }
         }
+        List<BlockPos> available = new ArrayList<>();
         for (BlockPos slot : positions) {
           BlockState bottom = world.getBlockState(slot.below());
           if (!bottom.isFaceSturdy(world, slot.below(), Direction.UP)) {

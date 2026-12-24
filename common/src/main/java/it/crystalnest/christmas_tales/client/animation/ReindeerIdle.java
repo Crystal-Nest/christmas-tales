@@ -10,8 +10,6 @@ import net.minecraft.client.animation.KeyframeAnimations;
  */
 public final class ReindeerIdle {
 
-  private ReindeerIdle() {}
-
   /**
    * Adult rest cycle.
    */
@@ -169,4 +167,6 @@ public final class ReindeerIdle {
       )
     )
     .build();
+
+  private ReindeerIdle() {}
 }

@@ -166,7 +166,7 @@ public final class Care {
       if (tag.startsWith(prefix)) {
         try {
           return UUID.fromString(tag.substring(prefix.length()));
-        } catch (IllegalArgumentException ignored) {
+        } catch (IllegalArgumentException _) {
           // Ignore malformed command tags.
         }
       }
