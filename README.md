@@ -2,7 +2,7 @@
 
 ---
 
-![Minecraft](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/minecraft/minecraft.svg "Minecraft")[![26.4](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/minecraft/26-4.svg "26.4")](https://modrinth.com/mod/christmas-tales/versions?g=26.4)![Separator](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/separator.svg)[![26.3](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/minecraft/26-3.svg "26.3")](https://modrinth.com/mod/christmas-tales/versions?g=26.3)![Separator](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/separator.svg)[![26.2](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/minecraft/26-2.svg "26.2")](https://modrinth.com/mod/christmas-tales/versions?g=26.2)![Separator](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/separator.svg)[![26.1.x](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/minecraft/26-1-x.svg "26.1.x")](https://modrinth.com/mod/christmas-tales/versions?g=26.1)
+![Minecraft](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/minecraft/minecraft.svg "Minecraft")[![26.4.x](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/minecraft/26-4-x.svg "26.4.x")](https://modrinth.com/mod/christmas-tales/versions?g=26.4)![Separator](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/separator.svg)[![26.3](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/minecraft/26-3.svg "26.3")](https://modrinth.com/mod/christmas-tales/versions?g=26.3)![Separator](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/separator.svg)[![26.2](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/minecraft/26-2.svg "26.2")](https://modrinth.com/mod/christmas-tales/versions?g=26.2)![Separator](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/separator.svg)[![26.1.x](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/minecraft/26-1-x.svg "26.1.x")](https://modrinth.com/mod/christmas-tales/versions?g=26.1)
 
 ![Loader](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/loader/loader.svg "Loader")[![NeoForge](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/loader/neoforge.svg "NeoForge")](https://modrinth.com/mod/christmas-tales/versions?l=neoforge)![Separator](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/separator.svg)[![Fabric](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/loader/fabric.svg "Fabric")](https://modrinth.com/mod/christmas-tales/versions?l=fabric)
 
@@ -12,19 +12,80 @@
 
 ---
 
-## Description
+## 📝 **Description**
 
 **Watch the night sky for Santa's sleigh!**
 
-Christmas Tales brings Christmas folklore to Minecraft. A rare nighttime encounter sends Santa across the sky in a flying sleigh pulled by nine reindeer, with Rudolph's glowing red nose out front and Christmas music announcing their arrival.
+Christmas Tales brings a little Christmas folklore to the Overworld. Build a Christmas tree with friends, wrap gifts for each other and listen for sleigh bells when the moon is full. What you do between visits matters: Santa might leave you something special, or you might wake up to Krampus at the foot of your bed!
 
-Find reindeer in cold biomes, gather a team of nine to fly a sleigh of your own, and see what Santa leaves for you. Your actions determine what's in his presents, from valuables to a lump of coal.
+Christmas Tales is in active development, with more features coming soon!
 
 Art by **Gaiezza**.
 
-## License
+## ✨ **Features**
 
-Christmas Tales is published under the [Crystal Nest Community License v1](https://github.com/Crystal-Nest/christmas-tales/blob/26.4/LICENSE). It uses the [Cobweb Mod Template](https://github.com/Crystal-Nest/cobweb-mod-template).
+### 🎅 A flight under the full moon
+
+Look up around midnight to catch Santa flying overhead! Eight reindeer pull his sleigh in pairs, with Rudolph's glowing red nose leading the way.
+
+![Rudolph leads Santa's sleigh across the night sky](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/christmas-tales/flight.gif)
+
+### 🎄 A Christmas tree for everyone
+
+Build a Christmas tree in the Overworld and put a **Christmas Tree Topper** on it. When the star lights up, right-click the trunk or the star to register for deliveries. Friends can share a tree, with room for 4, 20, 36 or 60 players depending on its size.
+
+![A glowing star above a Christmas tree with presents under its branches](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/christmas-tales/tree.png)
+
+See the [Christmas tree guide](https://github.com/Crystal-Nest/christmas-tales/wiki/Christmas-trees#building-your-first-tree) for instructions on building and expanding your tree.
+
+To qualify for your first visit, play in Survival or Adventure on two different days in the same lunar cycle. Be online before midnight on a full moon and stay for the visit. If you sleep through the night, check under the tree in the morning!
+
+### 🎁 Gifts for friends
+
+Craft a **Gift Box** with a row of string above two rows of paper. Fill it like a bundle, then combine it with paper and one or more dyes to mix your own wrapping color. Leave your gift anonymous or add paper and string to attach a card, choose a recipient and sign it.
+
+Right-click a placed gift to unwrap it, or break it to take it with you. Anyone can open a signed gift, so check the name on the tag first! You don't want to steal, do you?
+
+### 👹 Naughty or nice?
+
+Christmas Tales quietly keeps track of how you play. Good deeds like curing zombie villagers, repairing iron golems and freeing trapped allays can earn you better presents. Hurt villagers or open someone else's present and you might find coal and charcoal under the tree.
+
+If you've been especially naughty, **Krampus** may come for you instead. He can hurl coal from a distance, and don't even dream about skipping the night 👀
+
+![Krampus appears at the foot of the bed](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/christmas-tales/krampus.png)
+
+### 🦌 Wild reindeer
+
+Look for herds in cold biomes. Bring carrots to lure, heal and breed them. You might even spot a calf following the herd. Adult reindeer can drop leather and raw venison. Cook the venison over a campfire for a warm meal, but at what cost?
+
+![Two adult reindeer and a calf in the snow](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/christmas-tales/reindeer.png)
+
+## ⚙️ **Configuration**
+
+Use a data pack to customize Christmas Tales for your world. You can change which actions affect karma, how many points they earn or cost, and how quickly karma fades. You can also adjust the reward tiers, the contents of Santa's gifts and the chance of a visit from Krampus.
+
+See the [data pack guide](https://github.com/Crystal-Nest/christmas-tales/wiki/Configuration) for file locations, examples and the full list of settings.
+
+## 🔗 **Dependencies**
+
+| Mod                                                   | Loader | Requirement |
+|:------------------------------------------------------|:------:|:-----------:|
+| [Cobweb](https://modrinth.com/mod/cobweb)             |  All   |  Required   |
+| [Prometheus](https://modrinth.com/mod/prometheus-api) |  All   |  Optional   |
+
+## 🎨 **Asset credits**
+
+<details>
+<summary>Show credits</summary>
+
+**Gaiezza** created the artwork, models, textures and keyframe animations for Christmas Tales.
+
+</details>
+
+## 📜 **License and right of use**
+
+Feel free to use this mod for any modpack or video, just be sure to give credit and possibly link [here](https://github.com/Crystal-Nest/christmas-tales#readme).\
+This project is published under the [Crystal Nest Community License v1](https://github.com/Crystal-Nest/christmas-tales/blob/26.4/LICENSE).
 
 ## ❤️ **Support the Nest**
 
