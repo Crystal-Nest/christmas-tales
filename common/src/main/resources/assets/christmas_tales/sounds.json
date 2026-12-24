@@ -1,0 +1,281 @@
+{
+  "gift_open": {
+    "subtitle": "subtitles.christmas_tales.gift_open",
+    "sounds": [
+      {
+        "name": "christmas_tales:paper_open1",
+        "volume": 0.8
+      },
+      {
+        "name": "christmas_tales:paper_open2",
+        "volume": 0.8
+      },
+      {
+        "name": "christmas_tales:paper_open3",
+        "volume": 0.8
+      }
+    ]
+  },
+  "gift_place": {
+    "subtitle": "subtitles.christmas_tales.gift_place",
+    "sounds": [
+      {
+        "name": "christmas_tales:paper_place1",
+        "volume": 0.8
+      },
+      {
+        "name": "christmas_tales:paper_place2",
+        "volume": 0.8
+      },
+      {
+        "name": "christmas_tales:paper_place3",
+        "volume": 0.8
+      }
+    ]
+  },
+  "gift_break": {
+    "subtitle": "subtitles.christmas_tales.gift_break",
+    "sounds": [
+      {
+        "name": "christmas_tales:paper_break1",
+        "volume": 0.8
+      },
+      {
+        "name": "christmas_tales:paper_break2",
+        "volume": 0.8
+      },
+      {
+        "name": "christmas_tales:paper_break3",
+        "volume": 0.8
+      }
+    ]
+  },
+  "topper_on": {
+    "subtitle": "subtitles.christmas_tales.topper_on",
+    "sounds": [
+      {
+        "name": "christmas_tales:topper_on"
+      }
+    ]
+  },
+  "topper_off": {
+    "subtitle": "subtitles.christmas_tales.topper_off",
+    "sounds": [
+      {
+        "name": "minecraft:block/decorated_pot/insert_fail1"
+      },
+      {
+        "name": "minecraft:block/decorated_pot/insert_fail2"
+      }
+    ]
+  },
+  "reindeer_step": {
+    "subtitle": "subtitles.christmas_tales.reindeer_step",
+    "sounds": [
+      {
+        "type": "event",
+        "name": "minecraft:entity.goat.step"
+      }
+    ]
+  },
+  "reindeer_ambient": {
+    "subtitle": "subtitles.christmas_tales.reindeer_ambient",
+    "sounds": [
+      {
+        "name": "christmas_tales:reindeer_ambient1",
+        "volume": 0.468
+      },
+      {
+        "name": "christmas_tales:reindeer_ambient2",
+        "volume": 0.468
+      },
+      {
+        "name": "christmas_tales:reindeer_ambient3",
+        "volume": 0.468
+      }
+    ]
+  },
+  "reindeer_hurt": {
+    "subtitle": "subtitles.christmas_tales.reindeer_hurt",
+    "sounds": [
+      {
+        "name": "christmas_tales:reindeer_hurt",
+        "volume": 0.429
+      }
+    ]
+  },
+  "reindeer_death": {
+    "subtitle": "subtitles.christmas_tales.reindeer_death",
+    "sounds": [
+      {
+        "name": "christmas_tales:reindeer_death",
+        "volume": 0.85
+      }
+    ]
+  },
+  "fawn_ambient": {
+    "subtitle": "subtitles.christmas_tales.fawn_ambient",
+    "sounds": [
+      {
+        "name": "christmas_tales:fawn_ambient1",
+        "volume": 0.176
+      },
+      {
+        "name": "christmas_tales:fawn_ambient2",
+        "volume": 0.176
+      }
+    ]
+  },
+  "fawn_hurt": {
+    "subtitle": "subtitles.christmas_tales.fawn_hurt",
+    "sounds": [
+      {
+        "name": "christmas_tales:fawn_hurt",
+        "volume": 1.8
+      }
+    ]
+  },
+  "fawn_death": {
+    "subtitle": "subtitles.christmas_tales.fawn_death",
+    "sounds": [
+      {
+        "name": "christmas_tales:fawn_death",
+        "volume": 0.28
+      }
+    ]
+  },
+  "sleigh_bells": {
+    "subtitle": "subtitles.christmas_tales.sleigh_bells",
+    "sounds": [
+      {
+        "name": "christmas_tales:sleigh_bells",
+        "stream": true
+      }
+    ]
+  },
+  "santa_flyby": {
+    "subtitle": "subtitles.christmas_tales.santa_flyby",
+    "sounds": [
+      {
+        "name": "christmas_tales:santa_flyby",
+        "volume": 0.9
+      }
+    ]
+  },
+  "santa_laugh": {
+    "subtitle": "subtitles.christmas_tales.santa_laugh",
+    "sounds": [
+      {
+        "name": "christmas_tales:santa_laugh",
+        "volume": 0.351
+      }
+    ]
+  },
+  "krampus_ambient": {
+    "subtitle": "subtitles.christmas_tales.krampus_ambient",
+    "sounds": [
+      {
+        "name": "christmas_tales:krampus_ambient",
+        "volume": 0.5
+      }
+    ]
+  },
+  "krampus_hurt": {
+    "subtitle": "subtitles.christmas_tales.krampus_hurt",
+    "sounds": [
+      {
+        "name": "christmas_tales:krampus_hurt1",
+        "volume": 0.312
+      },
+      {
+        "name": "christmas_tales:krampus_hurt2",
+        "volume": 0.25
+      }
+    ]
+  },
+  "krampus_death": {
+    "subtitle": "subtitles.christmas_tales.krampus_death",
+    "sounds": [
+      {
+        "name": "christmas_tales:krampus_death1",
+        "volume": 0.8
+      },
+      {
+        "name": "christmas_tales:krampus_death2",
+        "volume": 0.55
+      }
+    ]
+  },
+  "krampus_melee": {
+    "subtitle": "subtitles.christmas_tales.krampus_melee",
+    "sounds": [
+      {
+        "name": "christmas_tales:krampus_melee",
+        "volume": 0.7
+      }
+    ]
+  },
+  "krampus_throw": {
+    "subtitle": "subtitles.christmas_tales.krampus_throw",
+    "sounds": [
+      {
+        "name": "christmas_tales:krampus_throw",
+        "volume": 0.85
+      }
+    ]
+  },
+  "coal_launch": {
+    "subtitle": "subtitles.christmas_tales.coal_launch",
+    "sounds": [
+      {
+        "name": "christmas_tales:coal_launch1",
+        "volume": 1.1
+      },
+      {
+        "name": "christmas_tales:coal_launch2",
+        "volume": 1.0
+      }
+    ]
+  },
+  "coal_hit": {
+    "subtitle": "subtitles.christmas_tales.coal_hit",
+    "sounds": [
+      {
+        "name": "christmas_tales:coal_hit1",
+        "volume": 0.85
+      },
+      {
+        "name": "christmas_tales:coal_hit2",
+        "volume": 0.8
+      }
+    ]
+  },
+  "krampus_appear": {
+    "subtitle": "subtitles.christmas_tales.krampus_appear",
+    "sounds": [
+      {
+        "name": "minecraft:block/trial_spawner/spawn2"
+      },
+      {
+        "name": "minecraft:block/trial_spawner/spawn3"
+      }
+    ]
+  },
+  "krampus_disappear": {
+    "subtitle": "subtitles.christmas_tales.krampus_disappear",
+    "sounds": [
+      {
+        "name": "minecraft:block/trial_spawner/ambient_ominous2"
+      },
+      {
+        "name": "minecraft:block/trial_spawner/ambient_ominous3"
+      },
+      {
+        "name": "minecraft:block/trial_spawner/ambient_ominous4"
+      },
+      {
+        "name": "minecraft:block/trial_spawner/ambient_ominous5"
+      }
+    ]
+  }
+}
