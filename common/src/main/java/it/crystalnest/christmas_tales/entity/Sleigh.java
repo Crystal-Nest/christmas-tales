@@ -346,8 +346,8 @@ public final class Sleigh extends Entity {
           }
         }
         if (loaded) {
-          double y = highest + level.getRandom().nextIntBetweenInclusive(tuning.minAltitude(), tuning.maxAltitude());
-          return new Route(new Vec3(start.x, y, start.z), direction.scale(2 * half), yaw, tuning.passDuration());
+          double y = (double) highest + level.getRandom().nextIntBetweenInclusive(tuning.minAltitude(), tuning.maxAltitude());
+          return new Route(new Vec3(start.x, y, start.z), direction.scale(2.0 * half), yaw, tuning.passDuration());
         }
       }
       return null;

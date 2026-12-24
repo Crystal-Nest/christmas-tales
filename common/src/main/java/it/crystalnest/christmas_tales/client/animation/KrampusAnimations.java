@@ -4,17 +4,69 @@ import net.minecraft.client.animation.AnimationChannel;
 import net.minecraft.client.animation.AnimationDefinition;
 import net.minecraft.client.animation.Keyframe;
 import net.minecraft.client.animation.KeyframeAnimations;
+import net.minecraft.client.model.geom.PartNames;
 
 /**
  * Walking and attack keyframes for Krampus.
  */
 public final class KrampusAnimations {
+
+  /**
+   * Left hoof bone name.
+   */
+  private static final String LEFT_HOOF = "left_hoof";
+
+  /**
+   * Right hoof bone name.
+   */
+  private static final String RIGHT_HOOF = "right_hoof";
+
+  /**
+   * Tail base bone name.
+   */
+  private static final String TAIL_BASE = "tail_base";
+
+  /**
+   * Tail middle bone name.
+   */
+  private static final String TAIL_MIDDLE = "tail_middle";
+
+  /**
+   * Tail tip bone name.
+   */
+  private static final String TAIL_TIP = "tail_tip";
+
+  /**
+   * Left finger 1 tip bone name.
+   */
+  private static final String LEFT_FINGER_1_TIP = "left_finger_1_tip";
+
+  /**
+   * Left finger 1 bone name.
+   */
+  private static final String LEFT_FINGER_1 = "left_finger_1";
+
+  /**
+   * Left finger 4 tip bone name.
+   */
+  private static final String LEFT_FINGER_4_TIP = "left_finger_4_tip";
+
+  /**
+   * Left finger 3 tip bone name.
+   */
+  private static final String LEFT_FINGER_3_TIP = "left_finger_3_tip";
+
+  /**
+   * Left finger 2 tip bone name.
+   */
+  private static final String LEFT_FINGER_2_TIP = "left_finger_2_tip";
+
   /**
    * Walking cycle.
    */
   public static final AnimationDefinition WALK = AnimationDefinition.Builder.withLength(2.95833F).looping()
     .addAnimation(
-      "left_hoof",
+      LEFT_HOOF,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -26,7 +78,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "left_hoof",
+      LEFT_HOOF,
       new AnimationChannel(
         AnimationChannel.Targets.POSITION,
         new Keyframe(0.0F, KeyframeAnimations.posVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -55,7 +107,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "left_leg",
+      PartNames.LEFT_LEG,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0F, 0.0F, 42.5F), AnimationChannel.Interpolations.LINEAR),
@@ -66,7 +118,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "left_leg",
+      PartNames.LEFT_LEG,
       new AnimationChannel(
         AnimationChannel.Targets.POSITION,
         new Keyframe(0.0F, KeyframeAnimations.posVec(-0.5030886208F, -4.7799946246F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -79,7 +131,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "right_hoof",
+      RIGHT_HOOF,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0F, 0.0F, 17.5F), AnimationChannel.Interpolations.LINEAR),
@@ -91,7 +143,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "right_hoof",
+      RIGHT_HOOF,
       new AnimationChannel(
         AnimationChannel.Targets.POSITION,
         new Keyframe(0.0F, KeyframeAnimations.posVec(-0.9537169507F, 0.3007057995F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -119,7 +171,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "right_leg",
+      PartNames.RIGHT_LEG,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0F, 0.0F, -10.0F), AnimationChannel.Interpolations.LINEAR),
@@ -129,7 +181,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "right_leg",
+      PartNames.RIGHT_LEG,
       new AnimationChannel(
         AnimationChannel.Targets.POSITION,
         new Keyframe(0.0F, KeyframeAnimations.posVec(7.4428107698F, -1.5113046684F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -146,7 +198,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "left_arm",
+      PartNames.LEFT_ARM,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(7.1566F, 2.2493F, -17.3594F), AnimationChannel.Interpolations.LINEAR),
@@ -157,7 +209,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "left_arm",
+      PartNames.LEFT_ARM,
       new AnimationChannel(
         AnimationChannel.Targets.POSITION,
         new Keyframe(0.0F, KeyframeAnimations.posVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -229,7 +281,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "tail_base",
+      TAIL_BASE,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -240,7 +292,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "tail_base",
+      TAIL_BASE,
       new AnimationChannel(
         AnimationChannel.Targets.POSITION,
         new Keyframe(0.0F, KeyframeAnimations.posVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -249,7 +301,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "tail_middle",
+      TAIL_MIDDLE,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0F, 0.0F, 5.0F), AnimationChannel.Interpolations.LINEAR),
@@ -260,7 +312,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "tail_middle",
+      TAIL_MIDDLE,
       new AnimationChannel(
         AnimationChannel.Targets.POSITION,
         new Keyframe(0.0F, KeyframeAnimations.posVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -269,7 +321,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "tail_tip",
+      TAIL_TIP,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0F, 0.0F, 7.5F), AnimationChannel.Interpolations.LINEAR),
@@ -280,7 +332,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "tail_tip",
+      TAIL_TIP,
       new AnimationChannel(
         AnimationChannel.Targets.POSITION,
         new Keyframe(0.0F, KeyframeAnimations.posVec(0.2394141004F, -0.6577848345F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -309,7 +361,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "right_arm",
+      PartNames.RIGHT_ARM,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0F, 0.0F, 20.0F), AnimationChannel.Interpolations.LINEAR),
@@ -320,7 +372,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "right_arm",
+      PartNames.RIGHT_ARM,
       new AnimationChannel(
         AnimationChannel.Targets.POSITION,
         new Keyframe(0.0F, KeyframeAnimations.posVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -328,7 +380,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "tongue",
+      PartNames.TONGUE,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(9.9627F, -0.8672F, -15.0755F), AnimationChannel.Interpolations.LINEAR),
@@ -337,7 +389,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "tongue",
+      PartNames.TONGUE,
       new AnimationChannel(
         AnimationChannel.Targets.POSITION,
         new Keyframe(0.0F, KeyframeAnimations.posVec(0.6742775082F, -0.3906598683F, 0.0522939222F), AnimationChannel.Interpolations.LINEAR),
@@ -346,7 +398,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "left_finger_1_tip",
+      LEFT_FINGER_1_TIP,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0569F, -1.2925F, 29.9719F), AnimationChannel.Interpolations.LINEAR),
@@ -355,7 +407,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "left_finger_1_tip",
+      LEFT_FINGER_1_TIP,
       new AnimationChannel(
         AnimationChannel.Targets.POSITION,
         new Keyframe(0.0F, KeyframeAnimations.posVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -363,7 +415,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "left_finger_1",
+      LEFT_FINGER_1,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.1062F, -0.5337F, 12.4876F), AnimationChannel.Interpolations.LINEAR),
@@ -372,7 +424,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "left_finger_1",
+      LEFT_FINGER_1,
       new AnimationChannel(
         AnimationChannel.Targets.POSITION,
         new Keyframe(0.0F, KeyframeAnimations.posVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -380,7 +432,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "left_finger_4_tip",
+      LEFT_FINGER_4_TIP,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.1158F, -0.7515F, 17.4827F), AnimationChannel.Interpolations.LINEAR),
@@ -389,7 +441,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "left_finger_4_tip",
+      LEFT_FINGER_4_TIP,
       new AnimationChannel(
         AnimationChannel.Targets.POSITION,
         new Keyframe(0.0F, KeyframeAnimations.posVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -431,7 +483,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "left_finger_3_tip",
+      LEFT_FINGER_3_TIP,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.1134F, -0.6425F, 14.9851F), AnimationChannel.Interpolations.LINEAR),
@@ -440,7 +492,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "left_finger_3_tip",
+      LEFT_FINGER_3_TIP,
       new AnimationChannel(
         AnimationChannel.Targets.POSITION,
         new Keyframe(0.0F, KeyframeAnimations.posVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -465,7 +517,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "left_finger_2_tip",
+      LEFT_FINGER_2_TIP,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -474,7 +526,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "left_finger_2_tip",
+      LEFT_FINGER_2_TIP,
       new AnimationChannel(
         AnimationChannel.Targets.POSITION,
         new Keyframe(0.0F, KeyframeAnimations.posVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -559,7 +611,7 @@ public final class KrampusAnimations {
    */
   public static final AnimationDefinition MELEE = AnimationDefinition.Builder.withLength(1.75F)
     .addAnimation(
-      "left_arm",
+      PartNames.LEFT_ARM,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -619,7 +671,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "tail_base",
+      TAIL_BASE,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -629,7 +681,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "tail_middle",
+      TAIL_MIDDLE,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -639,7 +691,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "tail_tip",
+      TAIL_TIP,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -660,7 +712,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "right_arm",
+      PartNames.RIGHT_ARM,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -672,21 +724,21 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "right_arm",
+      PartNames.RIGHT_ARM,
       new AnimationChannel(
         AnimationChannel.Targets.SCALE,
         new Keyframe(0.0F, KeyframeAnimations.scaleVec(1.0F, 1.0F, 1.0F), AnimationChannel.Interpolations.LINEAR)
       )
     )
     .addAnimation(
-      "tongue",
+      PartNames.TONGUE,
       new AnimationChannel(
         AnimationChannel.Targets.SCALE,
         new Keyframe(0.0F, KeyframeAnimations.scaleVec(1.0F, 1.0F, 1.0F), AnimationChannel.Interpolations.LINEAR)
       )
     )
     .addAnimation(
-      "left_finger_4_tip",
+      LEFT_FINGER_4_TIP,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -731,7 +783,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "left_finger_1",
+      LEFT_FINGER_1,
       new AnimationChannel(
         AnimationChannel.Targets.SCALE,
         new Keyframe(0.0F, KeyframeAnimations.scaleVec(1.0F, 1.0F, 1.0F), AnimationChannel.Interpolations.LINEAR),
@@ -740,7 +792,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "left_finger_2_tip",
+      LEFT_FINGER_2_TIP,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -749,7 +801,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "left_finger_1_tip",
+      LEFT_FINGER_1_TIP,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -758,7 +810,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "left_finger_3_tip",
+      LEFT_FINGER_3_TIP,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -773,7 +825,7 @@ public final class KrampusAnimations {
    */
   public static final AnimationDefinition RANGED = AnimationDefinition.Builder.withLength(2.25F)
     .addAnimation(
-      "left_hoof",
+      LEFT_HOOF,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -785,7 +837,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "left_leg",
+      PartNames.LEFT_LEG,
       new AnimationChannel(
         AnimationChannel.Targets.POSITION,
         new Keyframe(0.0F, KeyframeAnimations.posVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -796,7 +848,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "right_hoof",
+      RIGHT_HOOF,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -808,7 +860,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "right_leg",
+      PartNames.RIGHT_LEG,
       new AnimationChannel(
         AnimationChannel.Targets.POSITION,
         new Keyframe(0.0F, KeyframeAnimations.posVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -818,7 +870,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "left_arm",
+      PartNames.LEFT_ARM,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -859,7 +911,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "tail_tip",
+      TAIL_TIP,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -889,7 +941,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "right_arm",
+      PartNames.RIGHT_ARM,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -898,7 +950,7 @@ public final class KrampusAnimations {
       )
     )
     .addAnimation(
-      "tongue",
+      PartNames.TONGUE,
       new AnimationChannel(
         AnimationChannel.Targets.SCALE,
         new Keyframe(0.0F, KeyframeAnimations.scaleVec(1.0F, 1.0F, 1.0F), AnimationChannel.Interpolations.LINEAR),
