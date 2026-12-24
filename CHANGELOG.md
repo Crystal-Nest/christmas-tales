@@ -9,7 +9,7 @@ and this project adheres to [Crystal Nest Semantic Versioning](https://crystalne
 
 - Nothing new.
 
-## [v0.1.0] - 2026/12/dd
+## [v0.1.0] - 2026/12/24
 
 - **Christmas trees**
   - Added the Christmas Tree Topper. Place it above a tree built from logs and leaves to activate it. The star lights up when the tree is ready for deliveries.
