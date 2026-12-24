@@ -8,6 +8,7 @@ import net.minecraft.client.animation.KeyframeAnimation;
 import net.minecraft.client.model.EntityModel;
 import net.minecraft.client.model.geom.ModelLayerLocation;
 import net.minecraft.client.model.geom.ModelPart;
+import net.minecraft.client.model.geom.PartNames;
 import net.minecraft.client.model.geom.PartPose;
 import net.minecraft.client.model.geom.builders.CubeDeformation;
 import net.minecraft.client.model.geom.builders.CubeListBuilder;
@@ -22,6 +23,16 @@ import org.jspecify.annotations.NonNull;
  * Santa Claus model with separate standing, walking and seated rigs.
  */
 public final class SantaClausModel extends EntityModel<SantaClausRenderState> {
+
+  /**
+   * Right trouser leg bone name.
+   */
+  private static final String RIGHT_TROUSER_LEG = "right_trouser_leg";
+
+  /**
+   * Left trouser leg bone name.
+   */
+  private static final String LEFT_TROUSER_LEG = "left_trouser_leg";
 
   /**
    * Model layer containing the supplied rigs.
@@ -124,12 +135,12 @@ public final class SantaClausModel extends EntityModel<SantaClausRenderState> {
    */
   private static void addIdleRig(PartDefinition parent) {
     PartDefinition group = addUpperBody(parent, 6.9F);
-    group.addOrReplaceChild("right_arm", CubeListBuilder.create().texOffs(32, 45).addBox(-2.0F, 0.0F, -2.0F, 4.0F, 12.0F, 4.0F, CubeDeformation.NONE), PartPose.offset(-6.0F, -7.0F, 4.0F));
-    group.addOrReplaceChild("left_arm", CubeListBuilder.create().texOffs(48, 45).addBox(-2.0F, 0.0F, -2.0F, 4.0F, 12.0F, 4.0F, CubeDeformation.NONE), PartPose.offset(6.0F, -7.0F, 4.0F));
-    PartDefinition rightLeg = parent.addOrReplaceChild("right_leg", CubeListBuilder.create(), PartPose.offset(-2F, 12F, 2.4F));
-    rightLeg.addOrReplaceChild("right_trouser_leg", CubeListBuilder.create().texOffs(16, 53).addBox(-2F, 0F, -2F, 4F, 12F, 4F), PartPose.ZERO);
-    PartDefinition leftLeg = parent.addOrReplaceChild("left_leg", CubeListBuilder.create(), PartPose.offset(2F, 12F, 2.4F));
-    leftLeg.addOrReplaceChild("left_trouser_leg", CubeListBuilder.create().texOffs(0, 53).addBox(-2F, 0F, -2F, 4F, 12F, 4F), PartPose.ZERO);
+    group.addOrReplaceChild(PartNames.RIGHT_ARM, CubeListBuilder.create().texOffs(32, 45).addBox(-2.0F, 0.0F, -2.0F, 4.0F, 12.0F, 4.0F, CubeDeformation.NONE), PartPose.offset(-6.0F, -7.0F, 4.0F));
+    group.addOrReplaceChild(PartNames.LEFT_ARM, CubeListBuilder.create().texOffs(48, 45).addBox(-2.0F, 0.0F, -2.0F, 4.0F, 12.0F, 4.0F, CubeDeformation.NONE), PartPose.offset(6.0F, -7.0F, 4.0F));
+    PartDefinition rightLeg = parent.addOrReplaceChild(PartNames.RIGHT_LEG, CubeListBuilder.create(), PartPose.offset(-2F, 12F, 2.4F));
+    rightLeg.addOrReplaceChild(RIGHT_TROUSER_LEG, CubeListBuilder.create().texOffs(16, 53).addBox(-2F, 0F, -2F, 4F, 12F, 4F), PartPose.ZERO);
+    PartDefinition leftLeg = parent.addOrReplaceChild(PartNames.LEFT_LEG, CubeListBuilder.create(), PartPose.offset(2F, 12F, 2.4F));
+    leftLeg.addOrReplaceChild(LEFT_TROUSER_LEG, CubeListBuilder.create().texOffs(0, 53).addBox(-2F, 0F, -2F, 4F, 12F, 4F), PartPose.ZERO);
   }
 
   /**
@@ -139,12 +150,12 @@ public final class SantaClausModel extends EntityModel<SantaClausRenderState> {
    */
   private static void addWalkRig(PartDefinition parent) {
     PartDefinition group = addUpperBody(parent, 6.96F);
-    group.addOrReplaceChild("right_arm", CubeListBuilder.create().texOffs(32, 45).addBox(-2.0F, 2.0F, -2.0F, 4.0F, 12.0F, 4.0F, CubeDeformation.NONE), PartPose.offset(-6.0F, -9.0F, 4.0F));
-    group.addOrReplaceChild("left_arm", CubeListBuilder.create().texOffs(48, 45).addBox(-2.0F, 2.0F, -2.0F, 4.0F, 12.0F, 4.0F, CubeDeformation.NONE), PartPose.offset(6.0F, -9.0F, 4.0F));
-    PartDefinition rightLeg = parent.addOrReplaceChild("right_leg", CubeListBuilder.create(), PartPose.offsetAndRotation(-2.0F, 12.0F, 2.5F, -0.3054F, 0.0F, 0.0F));
-    rightLeg.addOrReplaceChild("right_trouser_leg", CubeListBuilder.create().texOffs(16, 53).addBox(-2.0F, 1.0569F, -2.6244F, 4.0F, 12.0F, 4.0F, new CubeDeformation(-0.05F)), PartPose.offsetAndRotation(0.0F, -1.1809F, 0.1331F, 0.3054F, 0.0F, 0.0F));
-    PartDefinition leftLeg = parent.addOrReplaceChild("left_leg", CubeListBuilder.create(), PartPose.offsetAndRotation(2.0F, 11.3F, 3.0F, -0.3054F, 0.0F, 0.0F));
-    leftLeg.addOrReplaceChild("left_trouser_leg", CubeListBuilder.create().texOffs(0, 53).addBox(-2.0F, 1.0569F, -2.6244F, 4.0F, 12.0F, 4.0F, new CubeDeformation(-0.05F)), PartPose.offsetAndRotation(0.0F, -0.3629F, -0.1333F, 0.3054F, 0.0F, 0.0F));
+    group.addOrReplaceChild(PartNames.RIGHT_ARM, CubeListBuilder.create().texOffs(32, 45).addBox(-2.0F, 2.0F, -2.0F, 4.0F, 12.0F, 4.0F, CubeDeformation.NONE), PartPose.offset(-6.0F, -9.0F, 4.0F));
+    group.addOrReplaceChild(PartNames.LEFT_ARM, CubeListBuilder.create().texOffs(48, 45).addBox(-2.0F, 2.0F, -2.0F, 4.0F, 12.0F, 4.0F, CubeDeformation.NONE), PartPose.offset(6.0F, -9.0F, 4.0F));
+    PartDefinition rightLeg = parent.addOrReplaceChild(PartNames.RIGHT_LEG, CubeListBuilder.create(), PartPose.offsetAndRotation(-2.0F, 12.0F, 2.5F, -0.3054F, 0.0F, 0.0F));
+    rightLeg.addOrReplaceChild(RIGHT_TROUSER_LEG, CubeListBuilder.create().texOffs(16, 53).addBox(-2.0F, 1.0569F, -2.6244F, 4.0F, 12.0F, 4.0F, new CubeDeformation(-0.05F)), PartPose.offsetAndRotation(0.0F, -1.1809F, 0.1331F, 0.3054F, 0.0F, 0.0F));
+    PartDefinition leftLeg = parent.addOrReplaceChild(PartNames.LEFT_LEG, CubeListBuilder.create(), PartPose.offsetAndRotation(2.0F, 11.3F, 3.0F, -0.3054F, 0.0F, 0.0F));
+    leftLeg.addOrReplaceChild(LEFT_TROUSER_LEG, CubeListBuilder.create().texOffs(0, 53).addBox(-2.0F, 1.0569F, -2.6244F, 4.0F, 12.0F, 4.0F, new CubeDeformation(-0.05F)), PartPose.offsetAndRotation(0.0F, -0.3629F, -0.1333F, 0.3054F, 0.0F, 0.0F));
   }
 
   /**
@@ -154,20 +165,20 @@ public final class SantaClausModel extends EntityModel<SantaClausRenderState> {
    */
   private static void addSeatedRig(PartDefinition parent) {
     PartDefinition group = addUpperBody(parent, 13.96F);
-    PartDefinition rightArm = group.addOrReplaceChild("right_arm", CubeListBuilder.create(), PartPose.offset(-6.0F, -9.0F, 4.0F));
+    PartDefinition rightArm = group.addOrReplaceChild(PartNames.RIGHT_ARM, CubeListBuilder.create(), PartPose.offset(-6.0F, -9.0F, 4.0F));
     rightArm.addOrReplaceChild("right_sleeve", CubeListBuilder.create().texOffs(32, 45).addBox(-2.0F, 2.0F, -2.0F, 4.0F, 12.0F, 4.0F, CubeDeformation.NONE), PartPose.offsetAndRotation(0.0F, 1.0F, 0.9F, -0.7854F, 0.0F, 0.0F));
-    PartDefinition leftArm = group.addOrReplaceChild("left_arm", CubeListBuilder.create(), PartPose.offset(6.0F, -9.0F, 4.0F));
+    PartDefinition leftArm = group.addOrReplaceChild(PartNames.LEFT_ARM, CubeListBuilder.create(), PartPose.offset(6.0F, -9.0F, 4.0F));
     leftArm.addOrReplaceChild("left_sleeve", CubeListBuilder.create().texOffs(48, 45).addBox(1.0F, 0.0F, -1.0F, 4.0F, 12.0F, 4.0F, CubeDeformation.NONE), PartPose.offsetAndRotation(-3.0F, 2.0F, -1.0F, -0.829F, 0.0F, 0.0F));
-    PartDefinition rightLeg = parent.addOrReplaceChild("right_leg", CubeListBuilder.create(), PartPose.offsetAndRotation(-2.0F, 12.0F, 2.5F, -0.3054F, 0.0F, 0.0F));
+    PartDefinition rightLeg = parent.addOrReplaceChild(PartNames.RIGHT_LEG, CubeListBuilder.create(), PartPose.offsetAndRotation(-2.0F, 12.0F, 2.5F, -0.3054F, 0.0F, 0.0F));
     rightLeg.addOrReplaceChild(
-      "right_trouser_leg",
+      RIGHT_TROUSER_LEG,
       CubeListBuilder.create()
         .texOffs(16, 53).addBox(-1.2005F, 4.6633F, 4.4717F, 4.0F, 12.0F, 4.0F, new CubeDeformation(-0.05F)),
       PartPose.offsetAndRotation(0.0F, -1.1809F, 0.1331F, -0.7734F, 0.1536F, 0.1555F)
     );
-    PartDefinition leftLeg = parent.addOrReplaceChild("left_leg", CubeListBuilder.create(), PartPose.offsetAndRotation(2.0F, 11.3F, 3.0F, -0.3054F, 0.0F, 0.0F));
+    PartDefinition leftLeg = parent.addOrReplaceChild(PartNames.LEFT_LEG, CubeListBuilder.create(), PartPose.offsetAndRotation(2.0F, 11.3F, 3.0F, -0.3054F, 0.0F, 0.0F));
     leftLeg.addOrReplaceChild(
-      "left_trouser_leg",
+      LEFT_TROUSER_LEG,
       CubeListBuilder.create()
         .texOffs(0, 53).addBox(-2.9561F, 4.625F, 4.4717F, 4.0F, 12.0F, 4.0F, new CubeDeformation(-0.05F)),
       PartPose.offsetAndRotation(0.0F, -0.3629F, -0.1333F, -0.7681F, -0.1841F, -0.1872F)
@@ -191,8 +202,8 @@ public final class SantaClausModel extends EntityModel<SantaClausRenderState> {
         float breath = Mth.sin(state.ageInTicks * 0.08F) * 0.075F;
         group.y += breath * 3.5F;
         head.xRot += breath * 0.35F;
-        group.getChild("right_arm").xRot = breath;
-        group.getChild("left_arm").xRot = breath;
+        group.getChild(PartNames.RIGHT_ARM).xRot = breath;
+        group.getChild(PartNames.LEFT_ARM).xRot = breath;
       }
       head.yRot += state.yRot * Mth.DEG_TO_RAD;
       head.xRot += state.xRot * Mth.DEG_TO_RAD;

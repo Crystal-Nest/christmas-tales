@@ -7,6 +7,7 @@ import net.minecraft.client.animation.KeyframeAnimation;
 import net.minecraft.client.model.EntityModel;
 import net.minecraft.client.model.geom.ModelLayerLocation;
 import net.minecraft.client.model.geom.ModelPart;
+import net.minecraft.client.model.geom.PartNames;
 import net.minecraft.client.model.geom.PartPose;
 import net.minecraft.client.model.geom.builders.CubeDeformation;
 import net.minecraft.client.model.geom.builders.CubeListBuilder;
@@ -88,7 +89,7 @@ public final class KrampusModel extends EntityModel<KrampusRenderState> {
     PartDefinition root = parent.addOrReplaceChild("root", CubeListBuilder.create(), PartPose.offsetAndRotation(-0.4F, 24.0F, -0.5F, 0.0F, 1.5708F, 0.0F));
     PartDefinition head = root.addOrReplaceChild("head", CubeListBuilder.create(), PartPose.offsetAndRotation(9.5F, -33.1F, -0.3F, 0.0F, 0.0F, 0.2182F));
     head.addOrReplaceChild("face", CubeListBuilder.create().texOffs(0, 46).addBox(-1.0F, -9.0F, -2.0F, 6.0F, 9.0F, 6.0F, CubeDeformation.NONE), PartPose.offsetAndRotation(-1.5474F, -0.8329F, -1.0F, 0.0F, 0.0F, 0.2618F));
-    PartDefinition tongue = head.addOrReplaceChild("tongue", CubeListBuilder.create(), PartPose.offset(3.4526F, -0.8329F, 0.0F));
+    PartDefinition tongue = head.addOrReplaceChild(PartNames.TONGUE, CubeListBuilder.create(), PartPose.offset(3.4526F, -0.8329F, 0.0F));
     // The entity cutout draws both sides of this flat tongue. Emit just one surface.
     tongue.addOrReplaceChild("tongue_surface", CubeListBuilder.create().texOffs(0, 65).addBox(0.1742F, -0.6187F, -1.0F, 0.0F, 9.0F, 2.0F, Set.of(Direction.WEST)), PartPose.offsetAndRotation(0.0F, 0.0F, 0.0F, 0.0F, 0.0F, -0.1309F));
     PartDefinition leftHorn = head.addOrReplaceChild("left_horn", CubeListBuilder.create(), PartPose.offsetAndRotation(4.0526F, -2.5329F, -0.5F, 0.0F, -0.1745F, 0.0F));
@@ -112,7 +113,7 @@ public final class KrampusModel extends EntityModel<KrampusRenderState> {
         .texOffs(0, 0).addBox(-3.0515F, -25.1781F, 10.0F, 8.0F, 14.0F, 12.0F, CubeDeformation.NONE),
       PartPose.offsetAndRotation(-4.0F, 11.0F, -16.0F, 0.0F, 0.0F, 0.2618F)
     );
-    PartDefinition leftArm = body.addOrReplaceChild("left_arm", CubeListBuilder.create().texOffs(34, 26).addBox(-1.6378F, 0.1473F, -2.0F, 4.0F, 20.0F, 4.0F, CubeDeformation.NONE), PartPose.offset(4.0F, -10.8F, 8.0F));
+    PartDefinition leftArm = body.addOrReplaceChild(PartNames.LEFT_ARM, CubeListBuilder.create().texOffs(34, 26).addBox(-1.6378F, 0.1473F, -2.0F, 4.0F, 20.0F, 4.0F, CubeDeformation.NONE), PartPose.offset(4.0F, -10.8F, 8.0F));
     PartDefinition leftFinger1 = leftArm.addOrReplaceChild("left_finger_1", CubeListBuilder.create().texOffs(24, 68).addBox(0.0622F, -0.0527F, -0.5F, 1.0F, 3.0F, 1.0F, CubeDeformation.NONE), PartPose.offset(2.3F, 18.2F, -2.0F));
     PartDefinition leftFinger1Tip = leftFinger1.addOrReplaceChild("left_finger_1_tip", CubeListBuilder.create(), PartPose.offset(0.7F, 3.0F, 0.0F));
     leftFinger1Tip.addOrReplaceChild("left_first_claw", CubeListBuilder.create().texOffs(32, 68).addBox(-0.8222F, -0.3544F, -0.6F, 1.0F, 3.0F, 1.0F, new CubeDeformation(-0.01F)), PartPose.offsetAndRotation(0.0F, 0.2F, 0.1F, 0.0F, 0.0F, 0.48F));
@@ -126,7 +127,7 @@ public final class KrampusModel extends EntityModel<KrampusRenderState> {
     PartDefinition leftFinger4 = leftArm.addOrReplaceChild("left_finger_4", CubeListBuilder.create().texOffs(28, 68).addBox(-0.1378F, -0.0527F, -0.5F, 1.0F, 3.0F, 1.0F, CubeDeformation.NONE), PartPose.offset(2.5F, 18.2F, 2.0F));
     PartDefinition leftFinger4Tip = leftFinger4.addOrReplaceChild("left_finger_4_tip", CubeListBuilder.create(), PartPose.offset(0.5F, 2.9F, 0.0F));
     leftFinger4Tip.addOrReplaceChild("left_fourth_claw", CubeListBuilder.create().texOffs(36, 68).addBox(-0.6837F, -0.0883F, -0.5F, 1.0F, 3.0F, 1.0F, new CubeDeformation(-0.01F)), PartPose.offsetAndRotation(0.0F, 0.0F, 0.0F, 0.0F, 0.0F, 0.48F));
-    PartDefinition rightArm = body.addOrReplaceChild("right_arm", CubeListBuilder.create().texOffs(40, 0).addBox(-1.6378F, -0.0527F, -2.2F, 4.0F, 20.0F, 4.0F, CubeDeformation.NONE), PartPose.offset(4.0F, -10.6F, -7.8F));
+    PartDefinition rightArm = body.addOrReplaceChild(PartNames.RIGHT_ARM, CubeListBuilder.create().texOffs(40, 0).addBox(-1.6378F, -0.0527F, -2.2F, 4.0F, 20.0F, 4.0F, CubeDeformation.NONE), PartPose.offset(4.0F, -10.6F, -7.8F));
     PartDefinition rightFinger1 = rightArm.addOrReplaceChild("right_finger_1", CubeListBuilder.create().texOffs(4, 69).addBox(0.1622F, -0.1527F, 0.1F, 1.0F, 3.0F, 1.0F, CubeDeformation.NONE), PartPose.offset(2.2F, 18.1F, 1.2F));
     PartDefinition rightFinger1Tip = rightFinger1.addOrReplaceChild("right_finger_1_tip", CubeListBuilder.create(), PartPose.offset(-0.2F, 2.8F, 0.5F));
     rightFinger1Tip.addOrReplaceChild("right_first_claw", CubeListBuilder.create().texOffs(12, 70).addBox(-0.6837F, -0.0883F, -0.4F, 1.0F, 3.0F, 1.0F, new CubeDeformation(-0.01F)), PartPose.offsetAndRotation(1.0F, 0.0F, 0.0F, 0.0F, 0.0F, 0.48F));
@@ -145,10 +146,10 @@ public final class KrampusModel extends EntityModel<KrampusRenderState> {
     PartDefinition rightFinger4 = rightArm.addOrReplaceChild("right_finger_4", CubeListBuilder.create().texOffs(70, 22).addBox(-0.0378F, -0.0527F, -0.6F, 1.0F, 3.0F, 1.0F, CubeDeformation.NONE), PartPose.offset(2.4F, 18.0F, -2.1F));
     PartDefinition rightFinger4Tip = rightFinger4.addOrReplaceChild("right_finger_4_tip", CubeListBuilder.create(), PartPose.offset(0.6F, 3.0F, -0.1F));
     rightFinger4Tip.addOrReplaceChild("right_fourth_claw", CubeListBuilder.create().texOffs(70, 26).addBox(-0.8222F, -0.3544F, -0.6F, 1.0F, 3.0F, 1.0F, new CubeDeformation(-0.01F)), PartPose.offsetAndRotation(0.0F, 0.2F, 0.1F, 0.0F, 0.0F, 0.48F));
-    PartDefinition rightLeg = root.addOrReplaceChild("right_leg", CubeListBuilder.create().texOffs(44, 51).addBox(0.0F, 0.0F, -2.6F, 5.0F, 8.0F, 5.0F, new CubeDeformation(-0.01F)), PartPose.offset(-1.0F, -21.0F, -3.5F));
+    PartDefinition rightLeg = root.addOrReplaceChild(PartNames.RIGHT_LEG, CubeListBuilder.create().texOffs(44, 51).addBox(0.0F, 0.0F, -2.6F, 5.0F, 8.0F, 5.0F, new CubeDeformation(-0.01F)), PartPose.offset(-1.0F, -21.0F, -3.5F));
     PartDefinition rightShin = rightLeg.addOrReplaceChild("right_shin", CubeListBuilder.create().texOffs(50, 24).addBox(-4.0F, 0.0F, -1.0F, 5.0F, 9.0F, 5.0F, new CubeDeformation(-0.02F)), PartPose.offset(0.0F, 8.0F, -1.6F));
     rightShin.addOrReplaceChild("right_hoof", CubeListBuilder.create().texOffs(56, 9).addBox(0.0F, 0.0F, -1.0F, 4.0F, 4.0F, 5.0F, new CubeDeformation(-0.03F)), PartPose.offset(0.0F, 9.0F, 0.0F));
-    PartDefinition leftLeg = root.addOrReplaceChild("left_leg", CubeListBuilder.create().texOffs(50, 38).addBox(-4.0F, 0.0F, -2.2F, 5.0F, 8.0F, 5.0F, new CubeDeformation(-0.01F)), PartPose.offset(3.0F, -21.0F, 3.1F));
+    PartDefinition leftLeg = root.addOrReplaceChild(PartNames.LEFT_LEG, CubeListBuilder.create().texOffs(50, 38).addBox(-4.0F, 0.0F, -2.2F, 5.0F, 8.0F, 5.0F, new CubeDeformation(-0.01F)), PartPose.offset(3.0F, -21.0F, 3.1F));
     PartDefinition leftShin = leftLeg.addOrReplaceChild("left_shin", CubeListBuilder.create().texOffs(24, 50).addBox(-4.0F, 0.0F, 3.0F, 5.0F, 9.0F, 5.0F, new CubeDeformation(-0.02F)), PartPose.offset(-4.0F, 8.0F, -5.2F));
     leftShin.addOrReplaceChild("left_hoof", CubeListBuilder.create().texOffs(56, 0).addBox(0.0F, 0.0F, 3.0F, 4.0F, 4.0F, 5.0F, new CubeDeformation(-0.03F)), PartPose.offset(0.0F, 9.0F, 0.0F));
     PartDefinition tail = root.addOrReplaceChild("tail", CubeListBuilder.create().texOffs(24, 46).addBox(-2.0F, -2.0F, -1.4F, 3.0F, 2.0F, 2.0F, CubeDeformation.NONE), PartPose.offset(-1.0F, -22.0F, 0.3F));
@@ -180,7 +181,7 @@ public final class KrampusModel extends EntityModel<KrampusRenderState> {
         .texOffs(0, 0).addBox(-3.0515F, -25.1781F, 10.0F, 8.0F, 14.0F, 12.0F, CubeDeformation.NONE),
       PartPose.offsetAndRotation(-3.0F, 12.0F, -16.0F, 0.0F, 0.0F, 0.2618F)
     );
-    PartDefinition leftArm = body.addOrReplaceChild("left_arm", CubeListBuilder.create().texOffs(34, 26).addBox(-1.6378F, 0.1473F, -2.0F, 4.0F, 20.0F, 4.0F, CubeDeformation.NONE), PartPose.offset(5.0F, -9.8F, 8.0F));
+    PartDefinition leftArm = body.addOrReplaceChild(PartNames.LEFT_ARM, CubeListBuilder.create().texOffs(34, 26).addBox(-1.6378F, 0.1473F, -2.0F, 4.0F, 20.0F, 4.0F, CubeDeformation.NONE), PartPose.offset(5.0F, -9.8F, 8.0F));
     PartDefinition leftFinger1 = leftArm.addOrReplaceChild("left_finger_1", CubeListBuilder.create().texOffs(24, 68).addBox(-0.6378F, 0.1473F, -0.5F, 1.0F, 3.0F, 1.0F, CubeDeformation.NONE), PartPose.offset(3.0F, 18.0F, -2.0F));
     PartDefinition leftFinger1Tip = leftFinger1.addOrReplaceChild("left_finger_1_tip", CubeListBuilder.create(), PartPose.offset(0.0F, 3.4F, 0.1F));
     leftFinger1Tip.addOrReplaceChild("left_first_claw", CubeListBuilder.create().texOffs(32, 68).addBox(-0.8222F, -0.3544F, -0.6F, 1.0F, 3.0F, 1.0F, new CubeDeformation(-0.01F)), PartPose.offsetAndRotation(0.0F, 0.0F, 0.0F, 0.0F, 0.0F, 0.48F));
@@ -194,7 +195,7 @@ public final class KrampusModel extends EntityModel<KrampusRenderState> {
     PartDefinition leftFinger4 = leftArm.addOrReplaceChild("left_finger_4", CubeListBuilder.create().texOffs(28, 68).addBox(0.3622F, -0.0527F, -0.5F, 1.0F, 3.0F, 1.0F, CubeDeformation.NONE), PartPose.offset(2.0F, 18.2F, 2.0F));
     PartDefinition leftFinger4Tip = leftFinger4.addOrReplaceChild("left_finger_4_tip", CubeListBuilder.create(), PartPose.offset(1.0F, 2.9F, 0.0F));
     leftFinger4Tip.addOrReplaceChild("left_fourth_claw", CubeListBuilder.create().texOffs(36, 68).addBox(-0.6837F, -0.0883F, -0.7F, 1.0F, 3.0F, 1.0F, new CubeDeformation(-0.01F)), PartPose.offsetAndRotation(0.0F, 0.0F, 0.2F, 0.0F, 0.0F, 0.48F));
-    PartDefinition rightArm = body.addOrReplaceChild("right_arm", CubeListBuilder.create().texOffs(40, 0).addBox(-1.6378F, -0.0527F, -2.2F, 4.0F, 20.0F, 4.0F, CubeDeformation.NONE), PartPose.offset(5.0F, -9.6F, -7.8F));
+    PartDefinition rightArm = body.addOrReplaceChild(PartNames.RIGHT_ARM, CubeListBuilder.create().texOffs(40, 0).addBox(-1.6378F, -0.0527F, -2.2F, 4.0F, 20.0F, 4.0F, CubeDeformation.NONE), PartPose.offset(5.0F, -9.6F, -7.8F));
     PartDefinition rightFinger1 = rightArm.addOrReplaceChild("right_finger_1", CubeListBuilder.create().texOffs(4, 69).addBox(2.3622F, -0.1527F, -0.5F, 1.0F, 3.0F, 1.0F, CubeDeformation.NONE), PartPose.offset(0.0F, 18.1F, 1.8F));
     PartDefinition rightFinger1Tip = rightFinger1.addOrReplaceChild("right_finger_1_tip", CubeListBuilder.create(), PartPose.offset(3.0F, 2.8F, -0.1F));
     rightFinger1Tip.addOrReplaceChild("right_first_claw", CubeListBuilder.create().texOffs(12, 70).addBox(-0.6837F, -0.0883F, -0.4F, 1.0F, 3.0F, 1.0F, new CubeDeformation(-0.01F)), PartPose.offsetAndRotation(0.0F, 0.0F, 0.0F, 0.0F, 0.0F, 0.48F));
@@ -215,7 +216,7 @@ public final class KrampusModel extends EntityModel<KrampusRenderState> {
     rightFinger4Tip.addOrReplaceChild("right_fourth_claw", CubeListBuilder.create().texOffs(70, 26).addBox(-0.8222F, -0.3544F, -0.6F, 1.0F, 3.0F, 1.0F, new CubeDeformation(-0.01F)), PartPose.offsetAndRotation(0.0F, 0.0F, 0.0F, 0.0F, 0.0F, 0.48F));
     PartDefinition head = body.addOrReplaceChild("head", CubeListBuilder.create(), PartPose.offsetAndRotation(7.5F, -11.1F, -0.2F, 0.0F, 0.0F, 0.2182F));
     head.addOrReplaceChild("face", CubeListBuilder.create().texOffs(0, 46).addBox(-1.0F, -9.0F, -2.0F, 6.0F, 9.0F, 6.0F, CubeDeformation.NONE), PartPose.offsetAndRotation(-1.5474F, -0.8329F, -1.0F, 0.0F, 0.0F, 0.2618F));
-    PartDefinition tongue = head.addOrReplaceChild("tongue", CubeListBuilder.create(), PartPose.offset(2.4763F, -0.6164F, 0.0F));
+    PartDefinition tongue = head.addOrReplaceChild(PartNames.TONGUE, CubeListBuilder.create(), PartPose.offset(2.4763F, -0.6164F, 0.0F));
     tongue.addOrReplaceChild("tongue_surface", CubeListBuilder.create().texOffs(0, 65).addBox(1.1704F, -0.7059F, -1.0F, 0.0F, 9.0F, 2.0F, Set.of(Direction.WEST)), PartPose.offsetAndRotation(0.0F, 0.0F, 0.0F, 0.0F, 0.0F, -0.1309F));
     PartDefinition leftHorn = head.addOrReplaceChild("left_horn", CubeListBuilder.create(), PartPose.offsetAndRotation(4.0526F, -2.5329F, -0.5F, 0.0F, -0.1745F, 0.0F));
     leftHorn.addOrReplaceChild("left_horn_tip", CubeListBuilder.create().texOffs(18, 64).addBox(5.0384F, 3.8553F, 1.4096F, 6.0F, 2.0F, 2.0F, new CubeDeformation(-0.02F)), PartPose.offsetAndRotation(6.5916F, -0.7989F, -0.2F, 0.0F, 0.0F, -1.789F));
@@ -232,10 +233,10 @@ public final class KrampusModel extends EntityModel<KrampusRenderState> {
     tailMiddle.addOrReplaceChild("tail_middle_fur", CubeListBuilder.create().texOffs(58, 64).addBox(-2.0F, 0.0F, -1.5F, 2.0F, 7.0F, 2.0F, CubeDeformation.NONE), PartPose.offsetAndRotation(-2.0F, -1.0F, 0.0F, 0.0F, 0.0F, 0.3491F));
     PartDefinition tailTip = tailMiddle.addOrReplaceChild("tail_tip", CubeListBuilder.create(), PartPose.offset(-1.0F, 3.0F, 0.0F));
     tailTip.addOrReplaceChild("tail_tip_fur", CubeListBuilder.create().texOffs(50, 64).addBox(-0.372F, 0.1881F, -1.5F, 2.0F, 10.0F, 2.0F, new CubeDeformation(-0.01F)), PartPose.offsetAndRotation(-4.1F, 1.0F, 0.0F, 0.0F, 0.0F, 0.9599F));
-    PartDefinition rightLeg = root.addOrReplaceChild("right_leg", CubeListBuilder.create().texOffs(44, 51).addBox(1.0F, 0.0F, -2.6F, 5.0F, 8.0F, 5.0F, new CubeDeformation(-0.01F)), PartPose.offset(-2.0F, -21.0F, -3.5F));
+    PartDefinition rightLeg = root.addOrReplaceChild(PartNames.RIGHT_LEG, CubeListBuilder.create().texOffs(44, 51).addBox(1.0F, 0.0F, -2.6F, 5.0F, 8.0F, 5.0F, new CubeDeformation(-0.01F)), PartPose.offset(-2.0F, -21.0F, -3.5F));
     PartDefinition rightShin = rightLeg.addOrReplaceChild("right_shin", CubeListBuilder.create().texOffs(50, 24).addBox(-3.0F, -11.0F, -1.0F, 5.0F, 9.0F, 5.0F, new CubeDeformation(-0.02F)), PartPose.offset(0.0F, 19.0F, -1.6F));
     rightShin.addOrReplaceChild("right_hoof", CubeListBuilder.create().texOffs(56, 9).addBox(0.0F, -4.0F, -1.0F, 4.0F, 4.0F, 5.0F, new CubeDeformation(-0.03F)), PartPose.offset(1.0F, 2.0F, 0.0F));
-    PartDefinition leftLeg = root.addOrReplaceChild("left_leg", CubeListBuilder.create().texOffs(50, 38).addBox(1.0F, 0.0F, -2.2F, 5.0F, 8.0F, 5.0F, new CubeDeformation(-0.01F)), PartPose.offset(-2.0F, -21.0F, 3.1F));
+    PartDefinition leftLeg = root.addOrReplaceChild(PartNames.LEFT_LEG, CubeListBuilder.create().texOffs(50, 38).addBox(1.0F, 0.0F, -2.2F, 5.0F, 8.0F, 5.0F, new CubeDeformation(-0.01F)), PartPose.offset(-2.0F, -21.0F, 3.1F));
     PartDefinition leftShin = leftLeg.addOrReplaceChild("left_shin", CubeListBuilder.create().texOffs(24, 50).addBox(-3.0F, -11.0F, 3.0F, 5.0F, 9.0F, 5.0F, new CubeDeformation(-0.02F)), PartPose.offset(0.0F, 19.0F, -5.2F));
     leftShin.addOrReplaceChild("left_hoof", CubeListBuilder.create().texOffs(56, 0).addBox(0.0F, -4.0F, 3.0F, 4.0F, 4.0F, 5.0F, new CubeDeformation(-0.03F)), PartPose.offset(1.0F, 2.0F, 0.0F));
   }
@@ -263,8 +264,8 @@ public final class KrampusModel extends EntityModel<KrampusRenderState> {
       body.y += breath * 0.39F;
       head.y += breath * 0.32F;
       head.zRot += breath * 0.035F;
-      body.getChild("right_arm").zRot = breath * 0.075F;
-      body.getChild("left_arm").zRot = -breath * 0.075F;
+      body.getChild(PartNames.RIGHT_ARM).zRot = breath * 0.075F;
+      body.getChild(PartNames.LEFT_ARM).zRot = -breath * 0.075F;
     }
     head.yRot += Mth.clamp(state.yRot, -45F, 45F) * Mth.DEG_TO_RAD;
     head.zRot += Mth.clamp(state.xRot, -35F, 35F) * Mth.DEG_TO_RAD;

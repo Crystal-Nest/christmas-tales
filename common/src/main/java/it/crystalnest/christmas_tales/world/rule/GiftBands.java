@@ -35,7 +35,7 @@ public record GiftBands(Interpolation interpolation, List<Band> bands) {
    * @return the validated definition or its rejection reason.
    */
   private DataResult<GiftBands> validate() {
-    if (bands.isEmpty() || bands.getFirst().min() > 0 || bands.getFirst().max() <= 0 || bands.getLast().max() != 100) {
+    if (bands.isEmpty() || bands.getFirst().min() > 0 || bands.getFirst().max() <= 0 || Double.compare(bands.getLast().max(), 100) != 0) {
       return DataResult.error(() -> "Gift bands must cover zero through 100");
     }
     for (int i = 1; i < bands.size(); i++) {

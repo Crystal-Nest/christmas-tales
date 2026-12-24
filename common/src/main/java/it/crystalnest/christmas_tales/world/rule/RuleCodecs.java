@@ -56,7 +56,7 @@ final class RuleCodecs {
       Codec.INT,
       Codec.doubleRange(min, max).comapFlatMap(
         value -> {
-          if (value == Math.rint(value)) {
+          if (Double.compare(value, Math.rint(value)) == 0) {
             return DataResult.success(value.intValue());
           }
           return DataResult.error(() -> "Expected an integer, got " + value);
