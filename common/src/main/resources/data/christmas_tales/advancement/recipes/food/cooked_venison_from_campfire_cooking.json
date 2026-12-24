@@ -14,7 +14,7 @@
     "has_the_recipe": {
       "trigger": "minecraft:recipe_unlocked",
       "conditions": {
-        "recipe": "christmas_tales:cooked_venison_from_campfire_cooking"
+        "recipes": "christmas_tales:cooked_venison_from_campfire_cooking"
       }
     }
   },
