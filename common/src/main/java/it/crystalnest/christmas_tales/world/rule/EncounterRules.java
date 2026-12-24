@@ -104,7 +104,7 @@ public record EncounterRules(int midnightGrace, Santa santa, Krampus krampus) {
      */
     public Power power(double karma) {
       for (Power tier : power.reversed()) {
-        if (karma < tier.at() || !tier.exclusive() && karma == tier.at()) {
+        if (tier.exclusive() ? karma < tier.at() : karma <= tier.at()) {
           return tier;
         }
       }
@@ -117,7 +117,7 @@ public record EncounterRules(int midnightGrace, Santa santa, Krampus krampus) {
      * @return the validated definition or its rejection reason.
      */
     private DataResult<Krampus> validate() {
-      if (power.isEmpty() || power.getFirst().at() != 100 || power.getFirst().exclusive()) {
+      if (power.isEmpty() || Double.compare(power.getFirst().at(), 100) != 0 || power.getFirst().exclusive()) {
         return DataResult.error(() -> "Power thresholds must start at 100 inclusive");
       }
       for (int i = 1; i < power.size(); i++) {

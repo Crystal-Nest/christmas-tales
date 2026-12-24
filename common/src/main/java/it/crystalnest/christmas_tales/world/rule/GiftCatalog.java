@@ -19,6 +19,12 @@ import java.util.Optional;
  * @param empty optional stop roll.
  */
 public record GiftCatalog(List<Entry> entries, Map<String, Family> enchantments, Optional<Empty> empty) {
+
+  /**
+   * Weight field shared by the gift catalog codecs.
+   */
+  private static final String WEIGHT_FIELD = "weight";
+
   /**
    * Codec for the weighted rewards in one gift catalog.
    */
@@ -63,7 +69,7 @@ public record GiftCatalog(List<Entry> entries, Map<String, Family> enchantments,
     public static final Codec<Entry> CODEC = RecordCodecBuilder.<Entry>create(
       instance -> instance.group(
         Item.CODEC.fieldOf("item").forGetter(Entry::item),
-        RuleCodecs.POSITIVE_COUNT.fieldOf("weight").forGetter(Entry::weight),
+        RuleCodecs.POSITIVE_COUNT.fieldOf(WEIGHT_FIELD).forGetter(Entry::weight),
         RuleCodecs.POSITIVE_COUNT.fieldOf("min").forGetter(Entry::min),
         RuleCodecs.POSITIVE_COUNT.fieldOf("max").forGetter(Entry::max),
         Codec.STRING.optionalFieldOf("enchant").forGetter(Entry::enchant)
@@ -121,7 +127,7 @@ public record GiftCatalog(List<Entry> entries, Map<String, Family> enchantments,
         Enchantment.CODEC.fieldOf("id").forGetter(Spell::id),
         RuleCodecs.POSITIVE_COUNT.fieldOf("min").forGetter(Spell::min),
         RuleCodecs.POSITIVE_COUNT.fieldOf("max").forGetter(Spell::max),
-        RuleCodecs.POSITIVE_COUNT.fieldOf("weight").forGetter(Spell::weight)
+        RuleCodecs.POSITIVE_COUNT.fieldOf(WEIGHT_FIELD).forGetter(Spell::weight)
       ).apply(instance, Spell::new)
     ).validate(Spell::validate);
 
@@ -151,7 +157,7 @@ public record GiftCatalog(List<Entry> entries, Map<String, Family> enchantments,
     public static final Codec<Empty> CODEC = RecordCodecBuilder.create(
       instance -> instance.group(
         RuleCodecs.integer(1, 63).fieldOf("minimum").forGetter(Empty::minimum),
-        RuleCodecs.POSITIVE_COUNT.fieldOf("weight").forGetter(Empty::weight)
+        RuleCodecs.POSITIVE_COUNT.fieldOf(WEIGHT_FIELD).forGetter(Empty::weight)
       ).apply(instance, Empty::new)
     );
   }

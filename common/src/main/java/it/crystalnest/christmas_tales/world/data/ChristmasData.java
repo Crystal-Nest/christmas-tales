@@ -256,7 +256,7 @@ public final class ChristmasData extends SavedData {
    */
   public double award(UUID id, KarmaAction key, long period, KarmaRules rules) {
     KarmaRules.Action action = rules.actions().get(key);
-    if (action != null && action.points() != 0) {
+    if (action != null && Math.abs(action.points()) > 0) {
       PlayerProfile player = profile(id);
       double before = player.score;
       double delta = action.points();
@@ -270,7 +270,7 @@ public final class ChristmasData extends SavedData {
           player.cycle = player.cycle.credit(cycle, key, delta);
         }
       }
-      if (delta != 0) {
+      if (Math.abs(delta) > 0) {
         return setScore(id, before + delta) - before;
       }
     }

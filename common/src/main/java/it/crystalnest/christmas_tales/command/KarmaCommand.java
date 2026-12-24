@@ -22,6 +22,11 @@ import java.util.UUID;
  */
 public final class KarmaCommand {
 
+  /**
+   * Target player argument name.
+   */
+  private static final String PLAYER_ARGUMENT = "player";
+
   private KarmaCommand() {}
 
   /**
@@ -33,11 +38,11 @@ public final class KarmaCommand {
     LiteralArgumentBuilder<CommandSourceStack> root = Commands.literal(Constants.MOD_ID).requires(Commands.hasPermission(CommandPermissionLevels.LEVEL_GAMEMASTERS));
     LiteralArgumentBuilder<CommandSourceStack> karma = Commands.literal("karma");
     for (String action : List.of("get", "reset")) {
-      karma.then(Commands.literal(action).then(Commands.argument("player", EntityArgument.player()).executes(context -> change(context, action, 0))));
+      karma.then(Commands.literal(action).then(Commands.argument(PLAYER_ARGUMENT, EntityArgument.player()).executes(context -> change(context, action, 0))));
     }
     for (String action : List.of("set", "add")) {
       var amount = Commands.argument("amount", DoubleArgument.doubleArg(-200, 200)).executes(context -> change(context, action, DoubleArgument.getDouble(context, "amount")));
-      karma.then(Commands.literal(action).then(Commands.argument("player", EntityArgument.player()).then(amount)));
+      karma.then(Commands.literal(action).then(Commands.argument(PLAYER_ARGUMENT, EntityArgument.player()).then(amount)));
     }
     dispatcher.register(root.then(karma));
   }
@@ -53,7 +58,7 @@ public final class KarmaCommand {
    * @throws CommandSyntaxException if the player is unavailable.
    */
   private static int change(CommandContext<CommandSourceStack> context, String action, double amount) throws CommandSyntaxException {
-    ServerPlayer player = EntityArgument.getPlayer(context, "player");
+    ServerPlayer player = EntityArgument.getPlayer(context, PLAYER_ARGUMENT);
     ChristmasData data = ChristmasData.get(player.level().getServer());
     UUID id = player.getUUID();
     switch (action) {

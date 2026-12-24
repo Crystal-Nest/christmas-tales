@@ -4,6 +4,7 @@ import net.minecraft.client.animation.AnimationChannel;
 import net.minecraft.client.animation.AnimationDefinition;
 import net.minecraft.client.animation.Keyframe;
 import net.minecraft.client.animation.KeyframeAnimations;
+import net.minecraft.client.model.geom.PartNames;
 
 /**
  * Walking, seated and rein gesture keyframes for Santa Claus.
@@ -11,11 +12,21 @@ import net.minecraft.client.animation.KeyframeAnimations;
 public final class SantaClausAnimations {
 
   /**
+   * Santa bone name.
+   */
+  private static final String SANTA = "santa";
+
+  /**
+   * Group bone name.
+   */
+  private static final String GROUP = "group";
+
+  /**
    * Walking cycle.
    */
   public static final AnimationDefinition WALK = AnimationDefinition.Builder.withLength(1.95833F).looping()
     .addAnimation(
-      "santa",
+      SANTA,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -26,7 +37,7 @@ public final class SantaClausAnimations {
       )
     )
     .addAnimation(
-      "santa",
+      SANTA,
       new AnimationChannel(
         AnimationChannel.Targets.POSITION,
         new Keyframe(0.0F, KeyframeAnimations.posVec(0.0F, -1.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -59,7 +70,7 @@ public final class SantaClausAnimations {
       )
     )
     .addAnimation(
-      "group",
+      GROUP,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -70,7 +81,7 @@ public final class SantaClausAnimations {
       )
     )
     .addAnimation(
-      "group",
+      GROUP,
       new AnimationChannel(
         AnimationChannel.Targets.POSITION,
         new Keyframe(0.0F, KeyframeAnimations.posVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -101,7 +112,7 @@ public final class SantaClausAnimations {
       )
     )
     .addAnimation(
-      "right_arm",
+      PartNames.RIGHT_ARM,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(32.5F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -112,7 +123,7 @@ public final class SantaClausAnimations {
       )
     )
     .addAnimation(
-      "right_leg",
+      PartNames.RIGHT_LEG,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(-32.5F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -123,7 +134,7 @@ public final class SantaClausAnimations {
       )
     )
     .addAnimation(
-      "left_arm",
+      PartNames.LEFT_ARM,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(-32.5F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -134,7 +145,7 @@ public final class SantaClausAnimations {
       )
     )
     .addAnimation(
-      "left_leg",
+      PartNames.LEFT_LEG,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(30.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -145,7 +156,7 @@ public final class SantaClausAnimations {
       )
     )
     .addAnimation(
-      "left_leg",
+      PartNames.LEFT_LEG,
       new AnimationChannel(
         AnimationChannel.Targets.POSITION,
         new Keyframe(0.0F, KeyframeAnimations.posVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR)
@@ -158,7 +169,7 @@ public final class SantaClausAnimations {
    */
   public static final AnimationDefinition SEATED = AnimationDefinition.Builder.withLength(4.0F).looping()
     .addAnimation(
-      "santa",
+      SANTA,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -166,7 +177,7 @@ public final class SantaClausAnimations {
       )
     )
     .addAnimation(
-      "santa",
+      SANTA,
       new AnimationChannel(
         AnimationChannel.Targets.POSITION,
         new Keyframe(0.0F, KeyframeAnimations.posVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -190,7 +201,7 @@ public final class SantaClausAnimations {
       )
     )
     .addAnimation(
-      "group",
+      GROUP,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -200,7 +211,7 @@ public final class SantaClausAnimations {
       )
     )
     .addAnimation(
-      "group",
+      GROUP,
       new AnimationChannel(
         AnimationChannel.Targets.POSITION,
         new Keyframe(0.0F, KeyframeAnimations.posVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -227,7 +238,7 @@ public final class SantaClausAnimations {
       )
     )
     .addAnimation(
-      "right_arm",
+      PartNames.RIGHT_ARM,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -236,7 +247,7 @@ public final class SantaClausAnimations {
       )
     )
     .addAnimation(
-      "right_arm",
+      PartNames.RIGHT_ARM,
       new AnimationChannel(
         AnimationChannel.Targets.POSITION,
         new Keyframe(0.0F, KeyframeAnimations.posVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -244,7 +255,7 @@ public final class SantaClausAnimations {
       )
     )
     .addAnimation(
-      "right_leg",
+      PartNames.RIGHT_LEG,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -252,7 +263,7 @@ public final class SantaClausAnimations {
       )
     )
     .addAnimation(
-      "right_leg",
+      PartNames.RIGHT_LEG,
       new AnimationChannel(
         AnimationChannel.Targets.POSITION,
         new Keyframe(0.0F, KeyframeAnimations.posVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -260,7 +271,7 @@ public final class SantaClausAnimations {
       )
     )
     .addAnimation(
-      "left_arm",
+      PartNames.LEFT_ARM,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -269,7 +280,7 @@ public final class SantaClausAnimations {
       )
     )
     .addAnimation(
-      "left_arm",
+      PartNames.LEFT_ARM,
       new AnimationChannel(
         AnimationChannel.Targets.POSITION,
         new Keyframe(0.0F, KeyframeAnimations.posVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -277,7 +288,7 @@ public final class SantaClausAnimations {
       )
     )
     .addAnimation(
-      "left_leg",
+      PartNames.LEFT_LEG,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -285,7 +296,7 @@ public final class SantaClausAnimations {
       )
     )
     .addAnimation(
-      "left_leg",
+      PartNames.LEFT_LEG,
       new AnimationChannel(
         AnimationChannel.Targets.POSITION,
         new Keyframe(0.0F, KeyframeAnimations.posVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -299,7 +310,7 @@ public final class SantaClausAnimations {
    */
   public static final AnimationDefinition FLICK = AnimationDefinition.Builder.withLength(2.41667F)
     .addAnimation(
-      "santa",
+      SANTA,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -308,7 +319,7 @@ public final class SantaClausAnimations {
       )
     )
     .addAnimation(
-      "santa",
+      SANTA,
       new AnimationChannel(
         AnimationChannel.Targets.POSITION,
         new Keyframe(0.0F, KeyframeAnimations.posVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -333,7 +344,7 @@ public final class SantaClausAnimations {
       )
     )
     .addAnimation(
-      "group",
+      GROUP,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -344,7 +355,7 @@ public final class SantaClausAnimations {
       )
     )
     .addAnimation(
-      "group",
+      GROUP,
       new AnimationChannel(
         AnimationChannel.Targets.POSITION,
         new Keyframe(0.0F, KeyframeAnimations.posVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -371,7 +382,7 @@ public final class SantaClausAnimations {
       )
     )
     .addAnimation(
-      "right_arm",
+      PartNames.RIGHT_ARM,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -383,7 +394,7 @@ public final class SantaClausAnimations {
       )
     )
     .addAnimation(
-      "right_arm",
+      PartNames.RIGHT_ARM,
       new AnimationChannel(
         AnimationChannel.Targets.POSITION,
         new Keyframe(0.0F, KeyframeAnimations.posVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -391,7 +402,7 @@ public final class SantaClausAnimations {
       )
     )
     .addAnimation(
-      "right_leg",
+      PartNames.RIGHT_LEG,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -399,7 +410,7 @@ public final class SantaClausAnimations {
       )
     )
     .addAnimation(
-      "right_leg",
+      PartNames.RIGHT_LEG,
       new AnimationChannel(
         AnimationChannel.Targets.POSITION,
         new Keyframe(0.0F, KeyframeAnimations.posVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -407,7 +418,7 @@ public final class SantaClausAnimations {
       )
     )
     .addAnimation(
-      "left_arm",
+      PartNames.LEFT_ARM,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -417,7 +428,7 @@ public final class SantaClausAnimations {
       )
     )
     .addAnimation(
-      "left_arm",
+      PartNames.LEFT_ARM,
       new AnimationChannel(
         AnimationChannel.Targets.POSITION,
         new Keyframe(0.0F, KeyframeAnimations.posVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -425,7 +436,7 @@ public final class SantaClausAnimations {
       )
     )
     .addAnimation(
-      "left_leg",
+      PartNames.LEFT_LEG,
       new AnimationChannel(
         AnimationChannel.Targets.ROTATION,
         new Keyframe(0.0F, KeyframeAnimations.degreeVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),
@@ -433,7 +444,7 @@ public final class SantaClausAnimations {
       )
     )
     .addAnimation(
-      "left_leg",
+      PartNames.LEFT_LEG,
       new AnimationChannel(
         AnimationChannel.Targets.POSITION,
         new Keyframe(0.0F, KeyframeAnimations.posVec(0.0F, 0.0F, 0.0F), AnimationChannel.Interpolations.LINEAR),

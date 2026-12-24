@@ -135,7 +135,7 @@ public final class GiftGenerator {
    */
   private static void enchant(ItemStack stack, GiftCatalog.Family family, RandomSource random) {
     // Consume the chance roll even for guaranteed enchantments to preserve seeded results.
-    if (random.nextDouble() < family.chance() || family.chance() == 1) {
+    if (random.nextDouble() < family.chance() || family.chance() >= 1) {
       List<GiftCatalog.Spell> choices = new ArrayList<>(family.choices());
       if (!stack.is(Items.ENCHANTED_BOOK)) {
         choices.removeIf(spell -> !spell.id().value().canEnchant(stack));
