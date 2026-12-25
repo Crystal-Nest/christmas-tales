@@ -6,7 +6,7 @@ import net.minecraft.server.MinecraftServer;
 /**
  * Access to the gameplay rules owned by the active server resources.
  */
-public interface GameplayService {
+public interface GameplayHelper {
   /**
    * Returns the rules from the last successful data pack load.
    *
