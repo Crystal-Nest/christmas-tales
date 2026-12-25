@@ -14,6 +14,7 @@ import it.crystalnest.christmas_tales.network.packet.RecipientsPacket;
 import it.crystalnest.christmas_tales.network.packet.SignGiftPacket;
 import it.crystalnest.christmas_tales.network.packet.TreeActionPacket;
 import it.crystalnest.christmas_tales.network.packet.TreePacket;
+import it.crystalnest.christmas_tales.platform.GameplayRulesHolder;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.SpawnPlacementTypes;
 import net.minecraft.world.item.CreativeModeTabs;
@@ -98,7 +99,7 @@ public final class CommonEventHandler {
    */
   @SubscribeEvent
   public static void handle(AddServerReloadListenersEvent event) {
-    event.addListener(GameplayReloadListener.ID, new GameplayReloadListener(event.getRegistryAccess()));
+    event.addListener(GameplayReloadListener.ID, new NeoForgeGameplayReloadListener(event.getRegistryAccess(), (GameplayRulesHolder) event.getServerResources()));
   }
 
   /**
