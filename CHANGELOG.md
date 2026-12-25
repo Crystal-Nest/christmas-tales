@@ -11,7 +11,7 @@ and this project adheres to [Crystal Nest Semantic Versioning](https://crystalne
 
 ## [v0.1.1] - 2026/12/25
 
-- Fixed a crash when creating a new singleplayer world on Fabric and NeoForge.
+- Fixed a crash when creating a new singleplayer world.
 
 ## [v0.1.0] - 2026/12/24
 
