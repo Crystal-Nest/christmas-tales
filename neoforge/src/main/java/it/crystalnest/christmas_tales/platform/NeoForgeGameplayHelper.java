@@ -1,13 +1,13 @@
 package it.crystalnest.christmas_tales.platform;
 
-import it.crystalnest.christmas_tales.platform.services.GameplayService;
+import it.crystalnest.christmas_tales.platform.services.GameplayHelper;
 import it.crystalnest.christmas_tales.world.rule.GameplayRules;
 import net.minecraft.server.MinecraftServer;
 
 /**
  * NeoForge gameplay rule access.
  */
-public final class NeoForgeGameplayService implements GameplayService {
+public final class NeoForgeGameplayHelper implements GameplayHelper {
   @Override
   public GameplayRules getRules(MinecraftServer server) {
     return ((GameplayRulesHolder) server.getServerResources().managers()).getGameplayRules();
