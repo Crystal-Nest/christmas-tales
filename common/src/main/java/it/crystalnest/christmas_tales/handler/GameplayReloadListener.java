@@ -5,6 +5,7 @@ import com.mojang.serialization.Codec;
 import com.mojang.serialization.DynamicOps;
 import com.mojang.serialization.JsonOps;
 import it.crystalnest.christmas_tales.Constants;
+import it.crystalnest.christmas_tales.platform.Services;
 import it.crystalnest.christmas_tales.world.rule.EncounterRules;
 import it.crystalnest.christmas_tales.world.rule.GameplayRules;
 import it.crystalnest.christmas_tales.world.rule.GiftBands;
@@ -13,34 +14,27 @@ import it.crystalnest.christmas_tales.world.rule.KarmaRules;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.resources.Identifier;
 import net.minecraft.server.MinecraftServer;
+import net.minecraft.server.packs.resources.PreparableReloadListener;
 import net.minecraft.server.packs.resources.Resource;
 import net.minecraft.server.packs.resources.ResourceManager;
-import net.minecraft.server.packs.resources.SimplePreparableReloadListener;
 import net.minecraft.util.StrictJsonParser;
-import net.minecraft.util.profiling.ProfilerFiller;
 import org.jspecify.annotations.NonNull;
 
 import java.io.BufferedReader;
 import java.io.IOException;
-import java.util.Collections;
 import java.util.HashMap;
 import java.util.Map;
-import java.util.WeakHashMap;
+import java.util.concurrent.CompletableFuture;
+import java.util.concurrent.Executor;
 
 /**
  * Reload listener for gameplay rules.
  */
-public final class GameplayReloadListener extends SimplePreparableReloadListener<GameplayRules> {
+public abstract class GameplayReloadListener implements PreparableReloadListener {
   /**
    * Listener identifier shared by both loaders.
    */
   public static final Identifier ID = Identifier.fromNamespaceAndPath(Constants.MOD_ID, "gameplay");
-
-  /**
-   * Gameplay rules by resource manager.<br>
-   * A later listener can still fail after this listener applies, so only the server's active manager selects the visible rules.
-   */
-  private static final Map<ResourceManager, GameplayRules> rules = Collections.synchronizedMap(new WeakHashMap<>());
 
   /**
    * Registry context of the incoming data packs.
@@ -50,7 +44,7 @@ public final class GameplayReloadListener extends SimplePreparableReloadListener
   /**
    * @param registries registry lookup for this reload.
    */
-  public GameplayReloadListener(HolderLookup.Provider registries) {
+  protected GameplayReloadListener(HolderLookup.Provider registries) {
     ops = registries.createSerializationContext(JsonOps.INSTANCE);
   }
 
@@ -59,18 +53,33 @@ public final class GameplayReloadListener extends SimplePreparableReloadListener
    *
    * @param server active server.
    * @return the complete rule set.
-   * @throws IllegalStateException if called before the first successful load.
    */
   public static GameplayRules get(MinecraftServer server) {
-    GameplayRules snapshot = rules.get(server.getResourceManager());
-    if (snapshot != null) {
-      return snapshot;
-    }
-    throw new IllegalStateException("Gameplay rules have not loaded");
+    return Services.GAMEPLAY.getRules(server);
   }
 
   @Override
-  protected @NonNull GameplayRules prepare(@NonNull ResourceManager manager, @NonNull ProfilerFiller profiler) {
+  public final @NonNull CompletableFuture<Void> reload(@NonNull SharedState state, @NonNull Executor preparationExecutor, @NonNull PreparationBarrier barrier, @NonNull Executor applyExecutor) {
+    return CompletableFuture.supplyAsync(() -> prepare(state.resourceManager()), preparationExecutor)
+      .thenCompose(barrier::wait)
+      .thenAcceptAsync(snapshot -> apply(snapshot, state), applyExecutor);
+  }
+
+  /**
+   * Stores the validated rules with the incoming server resources.
+   *
+   * @param snapshot complete rule set.
+   * @param state shared state of this reload.
+   */
+  protected abstract void apply(GameplayRules snapshot, SharedState state);
+
+  /**
+   * Reads all gameplay files and resolves the catalogs referenced by the gift bands.
+   *
+   * @param manager incoming resources.
+   * @return the complete rule set.
+   */
+  private GameplayRules prepare(ResourceManager manager) {
     KarmaRules karma = read(manager, "karma", KarmaRules.CODEC);
     EncounterRules encounters = read(manager, "encounters", EncounterRules.CODEC);
     GiftBands bands = read(manager, "bands", GiftBands.CODEC);
@@ -79,11 +88,6 @@ public final class GameplayReloadListener extends SimplePreparableReloadListener
       catalogs.computeIfAbsent(band.name(), name -> read(manager, "gifts/" + name, GiftCatalog.CODEC));
     }
     return new GameplayRules(karma, encounters, bands, Map.copyOf(catalogs));
-  }
-
-  @Override
-  protected void apply(@NonNull GameplayRules snapshot, @NonNull ResourceManager manager, @NonNull ProfilerFiller profiler) {
-    rules.put(manager, snapshot);
   }
 
   /**

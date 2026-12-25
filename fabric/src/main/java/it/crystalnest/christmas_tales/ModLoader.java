@@ -5,7 +5,7 @@ import it.crystalnest.christmas_tales.entity.EntityTypeRegistry;
 import it.crystalnest.christmas_tales.entity.Krampus;
 import it.crystalnest.christmas_tales.entity.Reindeer;
 import it.crystalnest.christmas_tales.entity.SantaClaus;
-import it.crystalnest.christmas_tales.handler.GameplayReloadListener;
+import it.crystalnest.christmas_tales.handler.FabricGameplayReloadListener;
 import it.crystalnest.christmas_tales.handler.ServerTickHandler;
 import it.crystalnest.christmas_tales.item.ItemRegistry;
 import it.crystalnest.christmas_tales.network.handler.GiftHandler;
@@ -64,7 +64,7 @@ public final class ModLoader implements ModInitializer {
     PayloadTypeRegistry.serverboundPlay().register(TreeActionPacket.TYPE, TreeActionPacket.CODEC);
     ServerPlayNetworking.registerGlobalReceiver(SignGiftPacket.TYPE, (packet, context) -> GiftHandler.handle(context.player(), packet));
     ServerPlayNetworking.registerGlobalReceiver(TreeActionPacket.TYPE, (packet, context) -> TreeHandler.handle(context.player(), packet));
-    DataResourceLoader.get().registerReloadListener(GameplayReloadListener.ID, GameplayReloadListener::new);
+    DataResourceLoader.get().registerReloadListener(FabricGameplayReloadListener.ID, FabricGameplayReloadListener::new);
     ServerTickEvents.END_SERVER_TICK.register(ServerTickHandler::handle);
   }
 }
