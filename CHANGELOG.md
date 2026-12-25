@@ -9,6 +9,10 @@ and this project adheres to [Crystal Nest Semantic Versioning](https://crystalne
 
 - Nothing new.
 
+## [v0.1.1] - 2026/12/25
+
+- Fixed a crash when creating a new singleplayer world on Fabric and NeoForge.
+
 ## [v0.1.0] - 2026/12/24
 
 - **Christmas trees**
@@ -41,4 +45,5 @@ and this project adheres to [Crystal Nest Semantic Versioning](https://crystalne
 [Unreleased]: https://github.com/Crystal-Nest/christmas-tales
 [README]: https://github.com/Crystal-Nest/christmas-tales#readme
 
+[v0.1.1]: https://github.com/crystal-nest/christmas-tales/releases?q=0.1.1
 [v0.1.0]: https://github.com/crystal-nest/christmas-tales/releases?q=0.1.0
