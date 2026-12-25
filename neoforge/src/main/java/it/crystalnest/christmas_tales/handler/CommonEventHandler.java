@@ -98,7 +98,7 @@ public final class CommonEventHandler {
    */
   @SubscribeEvent
   public static void handle(AddServerReloadListenersEvent event) {
-    event.addListener(GameplayReloadListener.ID, new GameplayReloadListener(event.getRegistryAccess()));
+    event.addRetainedListener(NeoForgeGameplayReloadListener.KEY, new NeoForgeGameplayReloadListener(event.getRegistryAccess()));
   }
 
   /**
